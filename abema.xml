@@ -136,6 +136,10 @@
 		<display-name>ABEMA SPECIAL 2チャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
 	</channel>
+	<channel id="special-plus-2">
+		<display-name>ABEMA SPECIAL 3チャンネル</display-name>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
+	</channel>
 	<channel id="abema-news">
 		<display-name>ABEMA NEWSチャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-news/logo.png" />
@@ -17741,6 +17745,60 @@ MC 永野&amp;井桁弘恵
 週末のボートレースはABEMAで！
 【提供】BOATRACE振興会</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-353_s10000_p1036/thumb001.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261122050000 +0000" stop="20261122130000 +0000">
+		<title>小籔千豊presents POKER SONIC 第3回 全話一挙</title>
+		<desc>「引っかかったな・・・」濱家の頭脳戦＆山内も驚愕する濱家の引きの強さとは？
+
+「今リスペクトしかないよね？」
+ずっと逆をいく男、すがちゃんの逆襲とは？
+
+「これは超高等テクニックです」
+アントニーが驚くDenの成長
+すがちゃん・Den…令和のカリスマたちがのダンス合戦
+
+黙ってられないカリスマキャラの先駆者狩野英孝は1人なぜか・・・日本の未来を憂う表情に</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2032_s3_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261122130000 +0000" stop="20261128033000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261128033000 +0000" stop="20261128150000 +0000">
+		<title>【11.28】GIFT 〜Girls Idol Festival Tokyo〜</title>
+		<desc>＝LOVE、AKB48、超ときめき♡宣伝部、乃木坂46、FRUITS ZIPPER、モーニング娘。'26ら豪華女性アイドルが集結！
+11月27日(金)から29日(日)の3日間、SGCホール有明およびTOYOTA ARENA TOKYOにてアイドルフェス『GIFT 〜Girls Idol Festival Tokyo〜』が開催。
+
+そのうち、DAY2・11月28日(土)とDAY3・11月29日(日)の模様をABEMAにて無料独占生中継。
+DAY1に出演するアイドルグループを含めた全20組のパフォーマンスを全曲お届けします！
+さらに放送終了後は無料見逃し配信も！お楽しみに！
+
+
+※DAY1・11/27(金)のパフォーマンスは、DAY2・11月28日(土)とDAY3・11月29日(日)のOA内で放送します。
+※出演アーティスト・放送時間は一部変更になる可能性があります。
+※一部のアーティストは収録での出演となります。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/289-45_s10000_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261128150000 +0000" stop="20261129033000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261129033000 +0000" stop="20261129150000 +0000">
+		<title>【11.29】GIFT 〜Girls Idol Festival Tokyo〜</title>
+		<desc>＝LOVE、AKB48、超ときめき♡宣伝部、乃木坂46、FRUITS ZIPPER、モーニング娘。'26ら豪華女性アイドルが集結！
+11月27日(金)から29日(日)の3日間、SGCホール有明およびTOYOTA ARENA TOKYOにてアイドルフェス『GIFT 〜Girls Idol Festival Tokyo〜』が開催。
+
+そのうち、DAY2・11月28日(土)とDAY3・11月29日(日)の模様をABEMAにて無料独占生中継。
+DAY1に出演するアイドルグループを含めた全20組のパフォーマンスを全曲お届けします！
+さらに放送終了後は無料見逃し配信も！お楽しみに！
+
+
+※DAY1・11/27(金)のパフォーマンスは、DAY2・11月28日(土)とDAY3・11月29日(日)のOA内で放送します。
+※出演アーティスト・放送時間は一部変更になる可能性があります。
+※一部のアーティストは収録での出演となります。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/289-45_s10000_p2/thumb001.png" />
 	</programme>
 	<programme channel="abema-news" start="20261121140000 +0000" stop="20261121160000 +0000">
 		<title>ABEMA NEWS　お休み前に最新ニュース</title>
@@ -37768,6 +37826,17 @@ SEIYA vs 鈴木孝司</desc>
 		<title>RISE178 全編</title>
 		<desc>2024年5月19日に東京・後楽園ホールにて開催された「RISE178」の模様をお届け!</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/464-19_s50_p5/thumb001.png" />
+	</programme>
+	<programme channel="fighting-sports" start="20261201224500 +0000" stop="20261206092000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png" />
+	</programme>
+	<programme channel="fighting-sports" start="20261206092000 +0000" stop="20261206130000 +0000">
+		<title>プロレスリング・ノア on ABEMA 後楽園ホール大会</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年12月6日に後楽園ホールで開催される「LEGACY RISE 2026」をABEMAで生中継!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-20_s10000_p2/thumb001.png" />
 	</programme>
 	<programme channel="njpw" start="20261126040000 +0000" stop="20261126074500 +0000">
 		<title>レスリングどんたく 2026 4.25</title>
