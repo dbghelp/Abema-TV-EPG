@@ -216,6 +216,14 @@
 		<display-name>格闘チャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png" />
 	</channel>
+	<channel id="fighting-sports2">
+		<display-name>格闘 2チャンネル</display-name>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports2/logo.png" />
+	</channel>
+	<channel id="rizin">
+		<display-name>RIZINチャンネル</display-name>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/rizin/logo.png" />
+	</channel>
 	<channel id="njpw">
 		<display-name>新日本プロレスチャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
@@ -1239,9 +1247,9 @@ Lynnさんご出演の「ホタルの嫁入り」をご紹介！
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/675-14_s1_p9/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime" start="20261221150000 +0000" stop="20261221164500 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-anime/logo.png" />
+		<title>ジョゼと虎と魚たち【無料ビデオ1週間】</title>
+		<desc>趣味の絵と本と想像の中で、自分の世界を生きるジョゼ。幼いころから車椅子の彼女は、ある日、危うく坂道で転げ落ちそうになったところを、大学生の恒夫に助けられる。海洋生物学を専攻する恒夫は、メキシコにしか生息しない幻の魚の群れをいつかその目で見るという夢を追いかけながら、バイトに明け暮れる勤労学生。そんな恒夫にジョゼとふたりで暮らす祖母・チヅは、あるバイトを持ち掛ける。それはジョゼの注文を聞いて、彼女の相手をすること。しかしひねくれていて口が悪いジョゼは恒夫に辛辣に当たり、恒夫もジョゼに我慢することなく真っすぐにぶつかっていく。そんな中で見え隠れするそれぞれの心の内と、縮まっていくふたりの心の距離。その触れ合いの中で、ジョゼは意を決して夢見ていた外の世界へ恒夫と共に飛び出すことを決めるが……。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/210-23_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime" start="20261221164500 +0000" stop="20261221170000 +0000">
 		<title>いくだもも！そびー #1〜3</title>
@@ -6644,9 +6652,9 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-305_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-live" start="20261222100000 +0000" stop="20261222114500 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/anime-live/logo.png" />
+		<title>ジョゼと虎と魚たち【無料ビデオ1週間】</title>
+		<desc>趣味の絵と本と想像の中で、自分の世界を生きるジョゼ。幼いころから車椅子の彼女は、ある日、危うく坂道で転げ落ちそうになったところを、大学生の恒夫に助けられる。海洋生物学を専攻する恒夫は、メキシコにしか生息しない幻の魚の群れをいつかその目で見るという夢を追いかけながら、バイトに明け暮れる勤労学生。そんな恒夫にジョゼとふたりで暮らす祖母・チヅは、あるバイトを持ち掛ける。それはジョゼの注文を聞いて、彼女の相手をすること。しかしひねくれていて口が悪いジョゼは恒夫に辛辣に当たり、恒夫もジョゼに我慢することなく真っすぐにぶつかっていく。そんな中で見え隠れするそれぞれの心の内と、縮まっていくふたりの心の距離。その触れ合いの中で、ジョゼは意を決して夢見ていた外の世界へ恒夫と共に飛び出すことを決めるが……。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/210-23_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-live" start="20261222114500 +0000" stop="20261222130000 +0000">
 		<title>ヤンキーハムスター シーズン1 #20〜51【無料ビデオ1週間】</title>
@@ -36257,6 +36265,143 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
 今、最高にスリリングな旅がはじまる!</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/139-124_s10_p1/thumb001.png" />
 	</programme>
+	<programme channel="fighting-sports2" start="20261220031500 +0000" stop="20261220073000 +0000">
+		<title>Krush.195 ～in KOBE～</title>
+		<desc>超攻撃型打撃格闘技「Krush」2026年12月20日神戸芸術センター・芸術劇場で行われる「Krush.195 ~in KOBE~」の模様を生中継!
+
+Krushスーパー・ライト級/3分3R 平田 大地 vs 石神 心
+
+Krushスーパー・フェザー級/3分3R 髙橋 陸斗 vs 秋山 莉央
+
+Krushフライ級/3分3R・延長1R 須々田 蓮 vs 根本 日向
+
+Krushスーパー・フェザー級/3分3R・延長1R 中野 大輝 vs 武蔵
+
+Krushスーパー・バンタム級/3分3R・延長1R 保井 広輝 vs 大石 享
+
+Krushフライ級/3分3R・延長1R 松本 愛斗 vs 榊原 統羽
+
+Krushフェザー級/3分3R・延長1R 大地 vs 杉本 健
+
+Krushライト級/3分3R・延長1R 東本 央貴 vs 三宅 祐弥
+
+Krushライト級/3分3R・延長1R 篠原 悠人 vs 斎藤 祐斗</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-151_s10000_p3/thumb001.png" />
+	</programme>
+	<programme channel="fighting-sports2" start="20261220073000 +0000" stop="20261220074500 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports2/logo.png" />
+	</programme>
+	<programme channel="fighting-sports2" start="20261220074500 +0000" stop="20261220120000 +0000">
+		<title>Krush.196 ～in KOBE～</title>
+		<desc>超攻撃型打撃格闘技「Krush」2026年12月20日神戸芸術センター・芸術劇場で行われる「Krush.196 ~in KOBE~」の模様を生中継!
+
+Krushライト級/3分3R 小福田 丈虎 vs 大部 玄太郎
+
+Krushバンタム級/3分3R 小福田 鉄生 vs 松田 大将
+
+Krushバンタム級/3分3R・延長1R 新井 真惺 vs 獅音
+
+Krushバンタム級/3分3R・延長1R 早田 吏喜 vs KING剛
+
+Krushフェザー級/3分3R・延長1R 啓斗 vs 木塚 勝樹
+
+-66.5kg契約/3分3R・延長1R 近藤 拳成 vs TOMO
+
+-53.5kg契約/3分3R・延長1R 安尾 瑠輝 vs 兵庫 志門
+
+Krushスーパー・ウェルター級/3分3R・延長1R 小田 尋久 vs 荒尾 祐太
+
+第10代Krushフェザー級王座決定トーナメント・決勝戦/3分3R・延長1R 松本 海翔 vs 橋本 雷汰</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-151_s10000_p4/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261220040000 +0000" stop="20261220083000 +0000">
+		<title>超RIZIN.6 公開練習&amp;榊󠄀原社長に呼び出されました【ABEMA拡大SP】</title>
+		<desc>▶︎前半概要
+【合同公開練習】
+出場選手が続々と登場し、試合直前のリアルな仕上がりを生披露
+
+&lt;登壇選手&gt;
+秋元強真、朝倉未来、桜庭大世、鈴木千裕、YA-MAN、大島沙緒里、スダリオ剛、エドポロキング、安井飛馬、平本丈、篠塚辰樹、村元友太郎、山本アーセン、冨澤大智、ドンマイ川端
+※選手の体調等により出演者変更となる場合がございます。
+
+
+▶︎後半概要
+【『榊󠄀原社長(バラさん)に呼び出されました』出張版】
+出場選手たちが語る大晦日マッチ+RIZIN的流行語企画を実施
+
+&lt;出演者&gt;
+・榊󠄀原信行
+・くるみ
+・秋元強真選手
+・ドンマイ川端選手
+・桜庭大世選手
+※選手の体調等により出演者変更となる場合がございます。
+
+
+ABEMAプレミアムに登録で、PPVチケットが割引で購入できます。
+
+対象プランについて
+・ABEMAプレミアム
+・ABEMAプレミアム | Disney+ スタンダード
+・ABEMAプレミアム | Disney+ プレミアム
+
+※対象プランに登録後、24時間限定で購入できます。
+※対象プランに登録後、割引チケットを選択し、金額をご確認のうえご購入ください。通常料金での購入後は、割引適用・差額返金・チケット変更はできません。
+※広告つきプランは対象外です。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s10001_p7/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261220083000 +0000" stop="20261220133000 +0000">
+		<title>超RIZIN.5 浪速の超復活祭り</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261220133000 +0000" stop="20261220183000 +0000">
+		<title>超RIZIN.5 浪速の超復活祭り</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261220183000 +0000" stop="20261220190000 +0000">
+		<title>シェイドゥラエフ【超RIZIN.6出場選手】</title>
+		<desc>2025年7月27日に開催される「超RIZIN.4 真夏の喧嘩祭り」の見どころをお届け!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261220190000 +0000" stop="20261220220500 +0000">
+		<title>RIZIN.55【後半】</title>
+		<desc>過去のRIZINの試合をお届けします</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p70/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261220220500 +0000" stop="20261221030000 +0000">
+		<title>RIZIN.52</title>
+		<desc>過去のRIZINの試合をお届けします</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p60/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261221030000 +0000" stop="20261221040000 +0000">
+		<title>朝倉未来【超RIZIN.6出場選手】</title>
+		<desc>2024年7月28日に開催される「超RIZIN.3」の見どころをお届け!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p14/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261221040000 +0000" stop="20261221085500 +0000">
+		<title>RIZIN.52</title>
+		<desc>過去のRIZINの試合をお届けします</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p60/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261221085500 +0000" stop="20261221100500 +0000">
+		<title>シェイドゥラエフ【超RIZIN.6出場選手】</title>
+		<desc>2025年5月4日に開催される「RIZIN男祭り」の見どころをお届け!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p80/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261221100500 +0000" stop="20261221150000 +0000">
+		<title>RIZIN.52</title>
+		<desc>過去のRIZINの試合をお届けします</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p60/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261221150000 +0000" stop="20261221195500 +0000">
+		<title>RIZIN.52</title>
+		<desc>過去のRIZINの試合をお届けします</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p60/thumb001.png" />
+	</programme>
 	<programme channel="njpw" start="20261212130000 +0000" stop="20261212170000 +0000">
 		<title>G1 CLIMAX 36 2026 優勝決定戦 8.16</title>
 		<desc>第1試合 YOSHI-HASHI＆エル・デスペラード＆田口隆祐＆安田優虎 vs 高橋裕二郎＆DOUKI＆SHO＆金丸義信 | 2026/8/16 G1 CLIMAX 36 東京・両国国技館</desc>
@@ -36613,9 +36758,14 @@ RISE女子トーナメント決勝戦 第13試合 寺山 日葵 vs 紅 絹
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1812222047964616684/thumb001.png" />
 	</programme>
 	<programme channel="njpw" start="20261221093000 +0000" stop="20261221130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
+		<title>新日本プロレス Road to TOKYO DOME</title>
+		<desc>▼1/4(月)東京ドーム大会『WRESTLE KINGDOM 21』
+「ABEMA de 新日本プロレスワールド(月額850円・税込)」でLIVE配信!
+ご登録はこちら▶︎ https://abema.tv/subscription/lp/b62d41d9-b143-43ae-8a87-0f41b4a7f734
+※2027/4/1〜配信範囲が過去5年分に拡大し、月額980円(税込)となります。
+
+1972年、アントニオ猪木が旗揚げした新日本プロレスは、日本で長い歴史を誇るプロレス団体。「ストロング・スタイル」という熱く激しい闘いを旗印に80年代、90年代には一大プロレス・ブームを巻き起こし、常に日本プロレス界のド真ん中で業界を牽引してきた。現在は日本だけでなく世界中から注目を集めているプロレス団体。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-450_s10000_p2/thumb001.png" />
 	</programme>
 	<programme channel="njpw" start="20261221130000 +0000" stop="20261221193000 +0000">
 		<title>WRESTLE KINGDOM 12(2018)</title>
