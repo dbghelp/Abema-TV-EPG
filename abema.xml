@@ -236,6 +236,10 @@
 		<display-name>新日本プロレスチャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
 	</channel>
+	<channel id="noah">
+		<display-name>NOAHチャンネル</display-name>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/noah/logo.png" />
+	</channel>
 	<channel id="hiphop">
 		<display-name>HIPHOPチャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/hiphop/logo.png" />
@@ -1168,9 +1172,12 @@ Lynnさんご出演の「ホタルの嫁入り」をご紹介！
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-683_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime" start="20261224160000 +0000" stop="20261224163000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-anime/logo.png" />
+		<title>ブラッククローバー 2nd Season #12・見逃し放送</title>
+		<desc>ネロ＆ゾラの合体魔法で一瞬の隙が生まれ、ヤミは闇魔法『餓鬼の遊戯場』を展開する。
+そして、ヤミの一撃がルチフェロに届いたことでルチフェロに火をつけ、アスタ・ユノ・ヤミ・ナハトvsルチフェロの最終決戦が始まる！
+戦いの最中、”悪魔同化（ユナイト）”を通してリーベの記憶の中を見たアスタ。リーベは自分のせいでリチタを失ったことにずっと苦しんでいたのだ……。
+お互いを知り、さらに強い絆を得たリーベとアスタは共闘を誓い、ついに真の”悪魔同化（ユナイト）”へ！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/15-36_s2_p182/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime" start="20261224163000 +0000" stop="20261224165800 +0000">
 		<title>アオアシ Season2 #12・見逃し放送</title>
@@ -2146,9 +2153,18 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/168-37_s1_p64/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-2" start="20261227090000 +0000" stop="20261227123000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-anime-2/logo.png" />
+		<title>TVアニメ『スピリットサークル』#1〜7【最新話】</title>
+		<desc>突きつけられたのは、自らの“魂”が犯した大罪――。
+霊が視える中学生・桶屋風太。
+彼の運命は、謎の転校生・石神鉱子との出会いで激変する。
+「あんたの魂を殺して、輪廻を断つ」
+鉱子から語られたのは、２人を結ぶ“前世からの因縁”だった。
+
+なぜ自分は命を狙われ、鉱子と戦わねばならないのか――。
+その理由を知るため風太は、遥かなる古代、果ては未来へと時空を超え、
+自らの“過去生”を巡る、壮絶な魂の旅へ出る。
+すべての真実が暴かれたとき、２人の運命に待つのは破滅か救いか――！？</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p120/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-2" start="20261227123000 +0000" stop="20261227133000 +0000">
 		<title>アンデッドアンラック Winter編【無料ビデオ12/31まで】</title>
@@ -2521,9 +2537,9 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/643-23_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-3" start="20261225233000 +0000" stop="20261226013000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-anime-3/logo.png" />
+		<title>パンどろぼう #1〜11【無料ビデオ2週間】</title>
+		<desc>まちのパンやのパンのなかに、なにものかがしのびこんでいる。それはパンのすがたをしたおおどろぼう、パンどろぼうだった！ぬすんだパンをかついでまちじゅうをかけぬけるパンどろぼうに、まちのみんなはおおさわぎ！かくれがににげかえったパンどろぼうは、だいすきなパンをおいしくいただき、ニヤリニヤリ。そんなパンどろぼうがパンをぬすむのは、いつかかなえたいゆめがあるからだった……！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-338_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-3" start="20261226013000 +0000" stop="20261226073000 +0000">
 		<title>超巡！超条先輩 #1〜12【無料ビデオ1週間】</title>
@@ -2546,9 +2562,9 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/12-32_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-3" start="20261226193000 +0000" stop="20261226213000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-anime-3/logo.png" />
+		<title>パンどろぼう #1〜11【無料ビデオ2週間】</title>
+		<desc>まちのパンやのパンのなかに、なにものかがしのびこんでいる。それはパンのすがたをしたおおどろぼう、パンどろぼうだった！ぬすんだパンをかついでまちじゅうをかけぬけるパンどろぼうに、まちのみんなはおおさわぎ！かくれがににげかえったパンどろぼうは、だいすきなパンをおいしくいただき、ニヤリニヤリ。そんなパンどろぼうがパンをぬすむのは、いつかかなえたいゆめがあるからだった……！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-338_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-3" start="20261226213000 +0000" stop="20261227030000 +0000">
 		<title>アオのハコ Season2 #26〜36【無料ビデオ1週間】</title>
@@ -2575,7 +2591,20 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 		<desc>港町ダーズを目指す師匠とフランは、道中で発見した浮遊島（ふゆうとう）に接近する。しかし骸骨騎士に迎撃され、あえなく墜落。落下した先で、死霊術師ジャン・ドゥービーに出会う。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/11-46_s2_p1/thumb001.png" />
 	</programme>
-	<programme channel="abema-anime-3" start="20261227153000 +0000" stop="20261228132800 +0000">
+	<programme channel="abema-anime-3" start="20261227153000 +0000" stop="20261227213000 +0000">
+		<title>どうも、好きな人に惚れ薬を依頼された魔女です。#1〜12【無料ビデオ2週間】</title>
+		<desc>「惚れ薬を作ってほしい」
+湖に住む魔女ロゼは、密かに想いを寄せていた騎士ハリージュから、その一言を告げられる。
+彼が想っているのは、自分ではない誰か――その現実に、ロゼは失恋する。
+
+それでも彼の依頼を断れず、惚れ薬が完成するまでの間だけでも一緒にいられたらと、切ない想いを胸に日々を重ねていくロゼ。
+叶わぬ恋だとわかっていても、想いは消せない。
+
+これは、不器用な引きこもり魔女×世話焼きな生真面目騎士。
+惚れ薬をきっかけに紡がれる、切ない恋物語。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-1rthzhecdme_s0_p101/thumb001.png" />
+	</programme>
+	<programme channel="abema-anime-3" start="20261227213000 +0000" stop="20261228132800 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-anime-3/logo.png" />
@@ -5619,7 +5648,7 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
 そんな想いをコンセプトに、明日の天気と空気情報を毎日放送する天気予報番組。天気のことはもちろん、温度や湿度バランスから美容や集中度などにまつわる、お役立ち”空気”予報をお届けします！
 
 【提供】ダイキン工業</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p239/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p267/thumb001.png" />
 	</programme>
 	<programme channel="anime-live" start="20261223130000 +0000" stop="20261223143000 +0000">
 		<title>声優と夜あそび 水【小野賢章×畠中祐】#27</title>
@@ -6114,8 +6143,8 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
 	</programme>
 	<programme channel="anime-live2" start="20261225100000 +0000" stop="20261225154500 +0000">
 		<title>鏢人 (字幕版) #1〜15【無料ビデオ2週間】</title>
-		<desc>coming soon</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p3/thumb001.png" />
+		<desc>西暦607年、隋の悪政と盗賊がはびこる大漠。鏢客の刀馬は幼い小七と旅を続け、莫さんへの借金を返すため賞金首を追っていた。羅刹に襲われた鏢隊の生き残りと出会い、赤沙鎮に潜む「双頭蛇」を追うことになる。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-942_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-live2" start="20261225154500 +0000" stop="20261225190000 +0000">
 		<title>No programme</title>
@@ -6132,30 +6161,30 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
 	</programme>
 	<programme channel="anime-live2" start="20261226013000 +0000" stop="20261226071500 +0000">
 		<title>鏢人 (字幕版) #1〜15【無料ビデオ2週間】</title>
-		<desc>coming soon</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p3/thumb001.png" />
+		<desc>西暦607年、隋の悪政と盗賊がはびこる大漠。鏢客の刀馬は幼い小七と旅を続け、莫さんへの借金を返すため賞金首を追っていた。羅刹に襲われた鏢隊の生き残りと出会い、赤沙鎮に潜む「双頭蛇」を追うことになる。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-942_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-live2" start="20261226071500 +0000" stop="20261226090000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/anime-live2/logo.png" />
 	</programme>
-	<programme channel="anime-live2" start="20261226090000 +0000" stop="20261226172000 +0000">
+	<programme channel="anime-live2" start="20261226090000 +0000" stop="20261226170000 +0000">
 		<title>ロードオブミステリーズ (字幕版) #1〜13【無料ビデオ2週間】</title>
-		<desc>coming soon</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p4/thumb001.png" />
+		<desc>1349年、周明瑞はクライン・モレッティとして目覚め、その体の本来の主は、不可解な自殺を遂げていたことを知る。帰郷を願って開運の儀式を試みたところ、灰色の霧に包まれた謎の空間にたどり着く。一方、夜を統べる者の隊長ダンは、ある手記の失踪事件を追っていた。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-943_s1_p1/thumb001.png" />
 	</programme>
-	<programme channel="anime-live2" start="20261226172000 +0000" stop="20261226200000 +0000">
+	<programme channel="anime-live2" start="20261226170000 +0000" stop="20261226200000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/anime-live2/logo.png" />
 	</programme>
-	<programme channel="anime-live2" start="20261226200000 +0000" stop="20261227042000 +0000">
+	<programme channel="anime-live2" start="20261226200000 +0000" stop="20261227040000 +0000">
 		<title>ロードオブミステリーズ (字幕版) #1〜13【無料ビデオ2週間】</title>
-		<desc>coming soon</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p4/thumb001.png" />
+		<desc>1349年、周明瑞はクライン・モレッティとして目覚め、その体の本来の主は、不可解な自殺を遂げていたことを知る。帰郷を願って開運の儀式を試みたところ、灰色の霧に包まれた謎の空間にたどり着く。一方、夜を統べる者の隊長ダンは、ある手記の失踪事件を追っていた。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/218-943_s1_p1/thumb001.png" />
 	</programme>
-	<programme channel="anime-live2" start="20261227042000 +0000" stop="20261227050000 +0000">
+	<programme channel="anime-live2" start="20261227040000 +0000" stop="20261227050000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/anime-live2/logo.png" />
@@ -8888,7 +8917,7 @@ YouTubeで「【アニメ】あたしンち公式チャンネル」と検索！<
 そんな想いをコンセプトに、明日の天気と空気情報を毎日放送する天気予報番組。天気のことはもちろん、温度や湿度バランスから美容や集中度などにまつわる、お役立ち”空気”予報をお届けします！
 
 【提供】ダイキン工業</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p239/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p267/thumb001.png" />
 	</programme>
 	<programme channel="family-anime-1" start="20261223110300 +0000" stop="20261223150000 +0000">
 		<title>ケロロ軍曹 4thシーズン #191〜198【無料ビデオ1週間】</title>
@@ -12603,7 +12632,7 @@ LINEヤフー前会長宅やSKY-HI設立の事務所へ
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p70/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261220140000 +0000" stop="20261220151500 +0000">
-		<title>チャンスの時間#390：触れられない禁断のイジり！先輩芸人との因縁暴露！拡大SP</title>
+		<title>チャンスの時間#390：M-1の知られざる裏側＆芸人界のタブー暴露！拡大SP</title>
 		<desc>【総決算！高野正成の触れてはいけない柔らか大賞2026】
 スピードワゴン小沢復帰後の楽屋、
 キングオブコント準優勝コンビの解散ステージ舞台裏など、
@@ -13181,9 +13210,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2056_s10000_p40/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261223113700 +0000" stop="20261223114000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+		<title>ダイキン空気予報 12/23</title>
+		<desc>人々の生活をよりよくする空気をお届けしたい。
+そんな想いをコンセプトに、明日の天気と空気情報を毎日放送する天気予報番組。天気のことはもちろん、温度や湿度バランスから美容や集中度などにまつわる、お役立ち”空気”予報をお届けします！
+
+【提供】ダイキン工業</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p267/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261223114000 +0000" stop="20261223130000 +0000">
 		<title>賑やかすぎる家庭で家事をこなす！＆お金の使い道を巡り仲間割れ！？すぱのび#87</title>
@@ -13412,22 +13444,19 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 ーこの""最低""な夫婦たちは、幸せになれるのかー</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p80/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261224141600 +0000" stop="20261224151500 +0000">
-		<title>ミュージック甲子園#9〜10</title>
-		<desc>音楽にかける18歳以下発掘バラエティ！ミュージック甲子園
-MC 永野&amp;井桁弘恵
-全国各地の音楽の原石を探し出し、目指すは「音楽の甲子園」！
-『別の人の彼女になったよ』など話題のラブソングを多数生み出すwacci・橋口洋平も絶賛のU-18アーティストが続々と！
-高校生弾き語りグランプリの決勝出場者に、Adoプロデュースのアイドルオーディションで最終審査まで進んだ高校生が登場！
-さらに、インストバンド・DEZOLVEが、高校生ジャズバンドを
-忖度なしのガチ評価！
-若き才能たちに伝えたい、プロになるために必要なこととは！？</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/289-44_s1_p9/thumb001.png" />
+	<programme channel="abema-special" start="20261224141600 +0000" stop="20261224154500 +0000">
+		<title>恋愛きょうだい ~チェジュ島編~ #1【独占配信】</title>
+		<desc>最初からこんなに大胆でもいいの?
+きょうだいの前で交わされる遠慮のない好意の表現にハラハラする初日の夜、心はすでに走り出し始めていた。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/367-17_s2_p1/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261224151500 +0000" stop="20261224164500 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+	<programme channel="abema-special" start="20261224154500 +0000" stop="20261224164500 +0000">
+		<title>RAPSTAR 2026 #11</title>
+		<desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。 
+
+9回目のシーズンとなる今回の応募者数は過去最多「12,953人」。 オーディション参加者は、人気ビートメイカーたちが制作したビートから1曲を選び、自己紹介のリリックを乗せたパフォーマンス動画を投稿。 
+豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s2026_p20/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261224164500 +0000" stop="20261224170000 +0000">
 		<title>【1/9、10】 GDA放送記念!歴代受賞の女性アーティストのパフォーマンス集!</title>
@@ -13458,10 +13487,48 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 全アーティストのパフォーマンスは、ABEMAにて無料見逃し配信中！</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261224220000 +0000" stop="20261225100000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+	<programme channel="abema-special" start="20261224220000 +0000" stop="20261224230000 +0000">
+		<title>ひみつのスピ会#4：予約必須！運気爆上げ神社&amp;占いでマユリカ中谷の熱愛的中！</title>
+		<desc>【きょうのマイスピ】
+厄年から大ブレイク！山梨の龍の洞穴の秘密
+業がなくなる！？空海伝授の技を使ったカルマ落としの秘密
+とことん未来を見通す秘密のぎっしりA4ノート
+座って幸運を呼ぶサターンの椅子の秘密</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2070_s1_p4/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261224230000 +0000" stop="20261225022300 +0000">
+		<title>わたしの完璧な秘書（吹替） 第20〜最終話</title>
+		<desc>実子のように育ててきたソジュンに本当の両親を説明したスヒョン。切なさに耐えきれず、公園で涙するスヒョンをジョンフンが慰める。一方、キャリアウェイに情報が漏れていることに気づいたジユンたちは、計画を変更する。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-265_s1_p20/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261225022300 +0000" stop="20261225024000 +0000">
+		<title>【1/9、10】 GDA放送記念!歴代受賞アーティストのパフォーマンス集!</title>
+		<desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
+2022年は、韓国・高尺スカイドームで開催。
+BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
+果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20010/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261225024000 +0000" stop="20261225100000 +0000">
+		<title>この最低な夫婦の終わり 全話一挙</title>
+		<desc>“最低”状態に陥った3組の夫婦が、
+夫婦関係を見直す7日間の旅へ。
+
+家事、育児、妊活、価値観のズレ、
+夫婦の圧倒的リアルを覗く。
+
+今回旅に出るのは、
+結婚6年目、2児の親である、
+15歳の年の差フラメンコ夫婦、夫・ススム(49)と妻・アキコ(34)
+
+結婚4年目、
+経営者の夫・コウヤ(28)と元SKE48の妻・リオン(29)
+
+結婚3年目、
+ブレイキングダウンに出場経験のあるジム経営者の夫・ケンタ(26)と元パリコレモデルの妻・ナナ(38)
+
+ーこの""最低""な夫婦たちは、幸せになれるのかー</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p10/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261225100000 +0000" stop="20261225120000 +0000">
 		<title>『ときめきファンファーレSECOND』#39</title>
@@ -13489,11 +13556,14 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261225123000 +0000" stop="20261225130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+		<title>富田鈴花のクルマで話そ。</title>
+		<desc>元日向坂46の富田鈴花と元モーニング娘。の生田衣梨奈。初対面の2人が、江ノ島を目指して気ままにドライブ!
+2人きりの車内では、アイドル時代の裏話から卒業後の心境まで、ぶっちゃけトークが止まらない。話題はいつしかプライベートへ。富田が初めて明かす恋愛観に、生田もびっくり!
+
+【提供:株式会社レイズ】</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-367_s1_p1/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261225130000 +0000" stop="20261225140000 +0000">
+	<programme channel="abema-special" start="20261225130000 +0000" stop="20261225134900 +0000">
 		<title>＃７：お世話になったセクシー女優大捜索＆美女ジムは天国か地獄</title>
 		<desc>青春時代、何度もお世話になったあの人にひと言お礼が言いたい
 そんな芸人たちの願いを叶えるべく
@@ -13503,14 +13573,36 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 番組で体を張った真空ジェシカ・ガクとラブレターズ・溜口を
 美女だらけのジムへご招待
 しかし有吉の指示でご褒美とは名ばかり“地獄”トレーニングが始まる</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p140/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2069_s1_p7/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261225134900 +0000" stop="20261225140000 +0000">
+		<title>【厳選トーク】裏垢ウララカ#1</title>
+		<desc>「芸能人の結婚に『事前に報告もらってました』って報告するやつ何なん！？」
+「LINEのアイコンがひらがな一文字の芸能人は遊んでるに決まってる。」
+「予約してない個室に案内されると、芸能人扱いされて脳汁出まくり。」
+「恋人が出来たからって友達との関係捨てるやつ、マジで無理！！」
+「ネットニュース見ましたって報告するやつ、どう思ったか言えよ卑怯者！」
+
+ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
+そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
+SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+
+普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p1001/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261225140000 +0000" stop="20261225143000 +0000">
-		<title>#112：パーラーカチ盛り ABEMA店</title>
-		<desc>日本が世界に誇る【ジャパニーズ娯楽】パチンコ・スロットの楽しさ・魅力を盛山店長とさらば青春の光が
-バラエティ企画を通して発信する！
+		<title>#112：美女の人間性検証ドッキリ！バズるために根も葉もない嘘をつく!?</title>
+		<desc>瀧山のポジションを懸けた採用試験完結編！
+セクシー美女3人に人間性ドッキリを仕掛ける
 
+番組が盛り上げるために嘘を付いて欲しいと頼まれた3人
+無茶な要求を飲んでしまうのか！？
+三者三様の反応にスタジオ騒然！
 
+新企画「瀧山あかねの彼女椅子」が始動！
+瀧山あかねがパチンコ・パチスロを勉強するため
+マルハンに訪れているお客さんに話を聞く
+パチンコ店で出会った常連客は59歳のプレイボーイ!?
 
 
 
@@ -13518,16 +13610,16 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 提供：マルハン北日本カンパニー</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p149/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261225143000 +0000" stop="20261225150000 +0000">
+	<programme channel="abema-special" start="20261225143000 +0000" stop="20261225151500 +0000">
 		<title>脳汁じゅ〜す Season3 #18</title>
 		<desc>「脳汁」、それは主に脳内で分泌され一種の快感をもたらす神経伝達物質の俗称。 
 この番組では、そんな脳汁＝アドレナリンを追い求め、
 様々なことに挑戦していくアドレナリン追及バラエティ番組。 
 
 【提供：SANYO】</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p88/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-283_s1_p61/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261225150000 +0000" stop="20261225161500 +0000">
+	<programme channel="abema-special" start="20261225151500 +0000" stop="20261225161500 +0000">
 		<title>CHANCE &amp; CHANGE #70</title>
 		<desc>日本全国のキャバクラで働くキャスト陣がスタジオに集い
 企画やコーナーを通してその素顔を紐解いていくこれまでにあるようでなかったキャバクラ×バラエティ番組（通称キャバラエティ）
@@ -13535,19 +13627,161 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 
 夜の世界で働く女性たちの可能性（CHANCE）を広げ、彼女たちのイメージを変える（CHANGE）番組！
 東京のみならず全国のキャバクラで働く人気キャストに焦点を当てて、日本全体のキャバクラ界を盛り上げます</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p141/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-265_s1_p70/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261225161500 +0000" stop="20261225171500 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+		<title>さらばの合法オークション#7：DRAW♡MEのドM専用商品＆M-1戦士が緊急参戦</title>
+		<desc>合法オークション、ついに最終戦へ突入！
+
+森脇梨々夏の商品が高く売れたしんいち・ニシダは、
+他のDRAW♡MEメンバー全員から根こそぎ商品調達する作戦を決行！
+㊙︎ゲストも登場し、波乱の展開に…!?
+
+東ブクロ・アリコンはDJ KOOを介して、あのM-1戦士を招集!?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2071_s1_p7/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261225171500 +0000" stop="20261225191700 +0000">
 		<title>カラオケ行こ!【~12/27無料！青春・恋愛映画が毎月入荷＆毎週無料】</title>
 		<desc>合唱部部長の岡聡実はヤクザの成田狂児に突然カラオケに誘われ、歌のレッスンを頼まれる。組のカラオケ大会で最下位になった者に待ち受ける“恐怖”を回避するため、何が何でも上達しなければならないというのだ。狂児の勝負曲はX JAPANの「紅」。聡実は、狂児に嫌々ながらも歌唱指導を行うことに。そんな二人がカラオケを通じて少しずつ打ち解けてきた頃、“ある事件”が起きてしまう。果たして二人の運命は!?</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/162-143_s1_p1/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261225191700 +0000" stop="20261226130000 +0000">
+	<programme channel="abema-special" start="20261225191700 +0000" stop="20261225215500 +0000">
+		<title>恋愛きょうだい ~チェジュ島編~ #1〜2</title>
+		<desc>最初からこんなに大胆でもいいの?
+きょうだいの前で交わされる遠慮のない好意の表現にハラハラする初日の夜、心はすでに走り出し始めていた。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/367-17_s2_p1/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261225215500 +0000" stop="20261225230000 +0000">
+		<title>最終回 恋ってこんなに楽しい、そう思えたのは彼がいたから 今日好き#5</title>
+		<desc>3日目、最終日。
+この旅でひまりを好きになった、きりゅうとれんと。
+ひまりが出した答えとは…？
+
+最後のアピールタイムで、わかなを呼び出したいつき。
+想いのこもったサプライズに、
+わかなの心は揺れ動いて…
+
+今夜、10人の恋物語が完結。
+
+提供：三菱ＵＦＪ銀行</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2056_s840_p1005/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261225230000 +0000" stop="20261226023000 +0000">
+		<title>この最低な夫婦の終わり #1~4【2026年人気恋リア】</title>
+		<desc>“最低”状態に陥った3組の夫婦が、
+夫婦関係を見直す7日間の旅へ。
+
+家事、育児、妊活、価値観のズレ、
+夫婦の圧倒的リアルを覗く。
+
+今回旅に出るのは、
+結婚6年目、2児の親である、
+15歳の年の差フラメンコ夫婦、夫・ススム(49)と妻・アキコ(34)
+
+結婚4年目、
+経営者の夫・コウヤ(28)と元SKE48の妻・リオン(29)
+
+結婚3年目、
+ブレイキングダウンに出場経験のあるジム経営者の夫・ケンタ(26)と元パリコレモデルの妻・ナナ(38)
+
+ーこの""最低""な夫婦たちは、幸せになれるのかー</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p10/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226023000 +0000" stop="20261226030000 +0000">
+		<title>ももいろ歌合戦2025 振り返りダイジェスト｜今年も大晦日に無料生放送が決定！</title>
+		<desc>ももいろクローバーZが超豪華出場者とともにお届けする、大晦日恒例の音楽の祭典『ももいろ歌合戦』
+今年も12月31日(木)ひる11時30分から、7時間以上にわたる無料生放送が決定！
+10回目を迎える今回も日本を代表する大御所や最新トレンドを抑えた話題のアーティストたちがジャンルの垣根を越えて続々と登場。
+1日限りの豪華パフォーマンスをお見逃しなく！
+
+今年の歌合戦をもっと楽しむために、大反響を呼んだ昨年のアイドルメドレーの模様を振り返ろう！
+全アーティストのパフォーマンスは、ABEMAにて無料見逃し配信中！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226030000 +0000" stop="20261226040000 +0000">
+		<title>ひみつのスピ会#4：予約必須！運気爆上げ神社&amp;占いでマユリカ中谷の熱愛的中！</title>
+		<desc>【きょうのマイスピ】
+厄年から大ブレイク！山梨の龍の洞穴の秘密
+業がなくなる！？空海伝授の技を使ったカルマ落としの秘密
+とことん未来を見通す秘密のぎっしりA4ノート
+座って幸運を呼ぶサターンの椅子の秘密</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2070_s1_p4/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226040000 +0000" stop="20261226082000 +0000">
+		<title>ガールオアレディ 3 #1~4【2026年人気恋リア】</title>
+		<desc>▼見どころ
+“女の35歳は売れ残り？”
+20代“Girl”と30代“Lady”が真剣勝負の婚活バトル開幕！
+「年収」「職業」「結婚願望」、男性に求めるスペックは年齢で変わる？
+見た目とスペックで男性を“選べる”ファーストコンタクトから
+男性に“選ばれる”夕食会まで初回から波乱必至の婚活バトル！
+
+▼概要
+“35歳は婚活市場の売れ残り…？”
+女の年齢と結婚のリアル
+20代“Girl”と30代“Lady”が真剣勝負の婚活
+「付き合うと結婚の違いって？」
+「顔・年収・性格…結婚で一番大事な条件は？」
+建前ナシ、本音でぶつかる12日間。
+選び、選ばれ運命の相手と結ばれるのは？
+
+6月14日(日)よる9時放送スタート！
+
+◆主題歌
+OKAMOTO'S「That's All I Wish」
+
+◆テーマソング
+Gyubin「You Light Up My Life」
+chilldspot「Ladyy」
+
+提供：株式会社ホットスタッフ</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1849_s3_p1/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226082000 +0000" stop="20261226083500 +0000">
+		<title>【1/9、10】 GDA放送記念!歴代受賞アーティストのパフォーマンス集!</title>
+		<desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
+2022年は、韓国・高尺スカイドームで開催。
+BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
+果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20010/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226083500 +0000" stop="20261226085400 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226085400 +0000" stop="20261226092400 +0000">
+		<title>ももいろ歌合戦2025 振り返りダイジェスト｜今年も大晦日に無料生放送が決定！</title>
+		<desc>ももいろクローバーZが超豪華出場者とともにお届けする、大晦日恒例の音楽の祭典『ももいろ歌合戦』
+今年も12月31日(木)ひる11時30分から、7時間以上にわたる無料生放送が決定！
+10回目を迎える今回も日本を代表する大御所や最新トレンドを抑えた話題のアーティストたちがジャンルの垣根を越えて続々と登場。
+1日限りの豪華パフォーマンスをお見逃しなく！
+
+今年の歌合戦をもっと楽しむために、大反響を呼んだ昨年のアイドルメドレーの模様を振り返ろう！
+全アーティストのパフォーマンスは、ABEMAにて無料見逃し配信中！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226092400 +0000" stop="20261226101900 +0000">
+		<title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
+		<desc>豪華スターが集うゴルフバトル「STAR CHIP GOLF」シーズン3開幕!!
+赤西仁がついにABEMA初登場！
+三浦翔平、鈴木愛理、ダイアン津田、さらに韓国女子ツアー通算3勝のアン・シネプロも参戦！
+華麗なショットから珍プレーまで予測不能のゴルフバトルが繰り広げられる！
+
+二日酔いで登場した赤西仁、波乱の第1打の行方は!?
+さらに、仲良しすぎる三浦翔平＆赤西仁のプライベートトークも炸裂！
+普段は見られない知られざる素顔が明らかに!!
+
+豪華スターたちが笑って、叫んで、本気で勝負する！
+果たして勝利を手にするのは!?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2028_s3_p1/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226101900 +0000" stop="20261226125700 +0000">
+		<title>ROOKIES-卒業-</title>
+		<desc>野球部の面々が3年に進級し、川藤(佐藤隆太)が二子玉川学園高校の教師に返り咲いた新学期。ニコガク野球部にはメジャーリーグを目指すという横柄な赤星(山本裕典)と、平塚(桐谷健太)をヒーローとして崇める濱中(石田卓也)という2人の新入生がやって来た。そんな中、不良生徒2人にからまれた赤星を庇い、キャプテン・御子柴(小出恵介)が骨折してしまう。そんな中、ついに迎えた予選大会決勝の相手は、エース・川上(武田航平)をピッチャーに擁する笹﨑高校。笹﨑高校の巧妙な作戦と川上のフォークボールを前に、ニコガクは大苦戦。安仁屋(市原隼人)の闘志も空回りしてしまう。そんな中、若菜(高岡蒼甫)に悲劇が・・・。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/273-1274_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226125700 +0000" stop="20261226130000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
@@ -13560,7 +13794,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p2/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261226140000 +0000" stop="20261226150000 +0000">
+	<programme channel="abema-special" start="20261226140000 +0000" stop="20261226150400 +0000">
 		<title>裏垢ウララカ#5：ニューヨークvsEBiDAN！チビは損!?全身ハイブラはダサい</title>
 		<desc>麒麟川島MC！""SNS""トークバラエティ！
 「焼肉で肉を焼きたがるヤツ、食通ぶるな！好きに食わせろよ」
@@ -13575,10 +13809,89 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p144/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261226150000 +0000" stop="20261227110000 +0000">
+	<programme channel="abema-special" start="20261226150400 +0000" stop="20261226220000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226220000 +0000" stop="20261226230000 +0000">
+		<title>ななにー 地下ABEMA #147 14歳の母…シンママ＆シンパパ壮絶人生</title>
+		<desc>14歳の母
+2歳年上のヤンチャ彼氏との間に妊娠発覚
+壮絶束縛結婚生活とは？
+
+15歳で出産現在17歳のシンママ
+モラハラ夫が陣痛の時に衝撃の一言
+
+16歳の時彼女の妊娠が発覚
+しかしその後親権をめぐる壮絶バトル！
+
+夫のスマホから…
+知り合いの女性の裸写真発見</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-980_s102_p248/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261226230000 +0000" stop="20261227025500 +0000">
+		<title>この最低な夫婦の終わり #5~8【2026年人気恋リア】</title>
+		<desc>“最低”状態に陥った3組の夫婦が、
+夫婦関係を見直す7日間の旅へ。
+
+家事、育児、妊活、価値観のズレ、
+夫婦の圧倒的リアルを覗く。
+
+今回旅に出るのは、
+結婚6年目、2児の親である、
+15歳の年の差フラメンコ夫婦、夫・ススム(49)と妻・アキコ(34)
+
+結婚4年目、
+経営者の夫・コウヤ(28)と元SKE48の妻・リオン(29)
+
+結婚3年目、
+ブレイキングダウンに出場経験のあるジム経営者の夫・ケンタ(26)と元パリコレモデルの妻・ナナ(38)
+
+ーこの""最低""な夫婦たちは、幸せになれるのかー</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p50/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261227025500 +0000" stop="20261227040000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+	</programme>
+	<programme channel="abema-special" start="20261227040000 +0000" stop="20261227100000 +0000">
+		<title>ガールオアレディ 3 #5~9【2026年人気恋リア】</title>
+		<desc>▼見どころ
+20代ガール４人、30代レディ４人、そして8人の男性。全員で暮らす共同生活。
+「また選んでくれなかった」レイを想う気持ちに迷うオダミユ。
+「自分から一度も誘わなかった」キョウヘイからの気持ちが冷めていくことに気づくマホ。
+そして突然、カナコの目に涙が溢れる。
+
+▼概要
+“35歳は婚活市場の売れ残り…？”
+女の年齢と結婚のリアル
+20代“Girl”と30代“Lady”が真剣勝負の婚活
+「付き合うと結婚の違いって？」
+「顔・年収・性格…結婚で一番大事な条件は？」
+建前ナシ、本音でぶつかる12日間。
+選び、選ばれ運命の相手と結ばれるのは？
+
+
+◆主題歌
+OKAMOTO'S「That's All I Wish」
+
+◆テーマソング
+Gyubin「You Light Up My Life」
+chilldspot「Ladyy」
+
+提供：株式会社ホットスタッフ</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1849_s3_p5/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261227100000 +0000" stop="20261227110000 +0000">
+		<title>ひみつのスピ会#4：予約必須！運気爆上げ神社&amp;占いでマユリカ中谷の熱愛的中！</title>
+		<desc>【きょうのマイスピ】
+厄年から大ブレイク！山梨の龍の洞穴の秘密
+業がなくなる！？空海伝授の技を使ったカルマ落としの秘密
+とことん未来を見通す秘密のぎっしりA4ノート
+座って幸運を呼ぶサターンの椅子の秘密</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2070_s1_p4/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261227110000 +0000" stop="20261227115300 +0000">
 		<title>ななにー 地下ABEMA #148 スターに激似！イケメン＆美女大集合！</title>
@@ -13596,9 +13909,19 @@ timeleszのコンサートに行くと
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p192/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261227115300 +0000" stop="20261227130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
+		<title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
+		<desc>豪華スターが集うゴルフバトル「STAR CHIP GOLF」シーズン3開幕!!
+赤西仁がついにABEMA初登場！
+三浦翔平、鈴木愛理、ダイアン津田、さらに韓国女子ツアー通算3勝のアン・シネプロも参戦！
+華麗なショットから珍プレーまで予測不能のゴルフバトルが繰り広げられる！
+
+二日酔いで登場した赤西仁、波乱の第1打の行方は!?
+さらに、仲良しすぎる三浦翔平＆赤西仁のプライベートトークも炸裂！
+普段は見られない知られざる素顔が明らかに!!
+
+豪華スターたちが笑って、叫んで、本気で勝負する！
+果たして勝利を手にするのは!?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2028_s3_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261227130000 +0000" stop="20261227140000 +0000">
 		<title>HEADS-UP DUNGEON#1 芸能界の猛者たちがモンスターへ挑む！</title>
@@ -13610,7 +13933,22 @@ timeleszのコンサートに行くと
 		<desc>千鳥MC「チャンスの時間」！ 身近にある、言われてみれば気になるクセ強めの疑問を取り上げたり、気になる若手芸人が対決したり、今後活躍するであろうニュースターを発掘していく番組！千鳥もこの番組に出る人も、またこの番組を観る人もチャンスをつかむための時間！</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p89/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261227151500 +0000" stop="20261228115700 +0000">
+	<programme channel="abema-special" start="20261227151500 +0000" stop="20261227161000 +0000">
+		<title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
+		<desc>豪華スターが集うゴルフバトル「STAR CHIP GOLF」シーズン3開幕!!
+赤西仁がついにABEMA初登場！
+三浦翔平、鈴木愛理、ダイアン津田、さらに韓国女子ツアー通算3勝のアン・シネプロも参戦！
+華麗なショットから珍プレーまで予測不能のゴルフバトルが繰り広げられる！
+
+二日酔いで登場した赤西仁、波乱の第1打の行方は!?
+さらに、仲良しすぎる三浦翔平＆赤西仁のプライベートトークも炸裂！
+普段は見られない知られざる素顔が明らかに!!
+
+豪華スターたちが笑って、叫んで、本気で勝負する！
+果たして勝利を手にするのは!?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2028_s3_p1/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261227161000 +0000" stop="20261228115700 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
@@ -13623,7 +13961,15 @@ timeleszのコンサートに行くと
 【提供】ダイキン工業</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p82/thumb001.png" />
 	</programme>
-	<programme channel="abema-special" start="20261228120000 +0000" stop="20261229140000 +0000">
+	<programme channel="abema-special" start="20261228120000 +0000" stop="20261228131000 +0000">
+		<title>KYOUSUKI MUSIC STAGE 2026</title>
+		<desc>▼みどころ
+KYOUSUKI MUSIC STAGE 2026
+今日好きメンバーがお届けする年末の歌番組
+2026年話題になった楽曲の数々をカバー！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-31_s2_p16/thumb001.png" />
+	</programme>
+	<programme channel="abema-special" start="20261228131000 +0000" stop="20261229140000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-special/logo.png" />
@@ -15055,9 +15401,12 @@ ABEMAパチンコNEWSではあの芸能人そっくりの
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2068_s1_p10/thumb001.png" />
 	</programme>
 	<programme channel="special-plus" start="20261223135700 +0000" stop="20261223140000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
+		<title>ダイキン空気予報 12/23</title>
+		<desc>人々の生活をよりよくする空気をお届けしたい。
+そんな想いをコンセプトに、明日の天気と空気情報を毎日放送する天気予報番組。天気のことはもちろん、温度や湿度バランスから美容や集中度などにまつわる、お役立ち”空気”予報をお届けします！
+
+【提供】ダイキン工業</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p267/thumb001.png" />
 	</programme>
 	<programme channel="special-plus" start="20261223140000 +0000" stop="20261223151700 +0000">
 		<title>#8：最終回！ついに、この"最低"な夫婦が終わる！</title>
@@ -15262,7 +15611,7 @@ MC 永野&amp;井桁弘恵
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
 	</programme>
 	<programme channel="special-plus" start="20261224160000 +0000" stop="20261224171500 +0000">
-		<title>チャンスの時間#390：触れられない禁断のイジり！先輩芸人との因縁暴露！拡大SP</title>
+		<title>チャンスの時間#390：M-1の知られざる裏側＆芸人界のタブー暴露！拡大SP</title>
 		<desc>【総決算！高野正成の触れてはいけない柔らか大賞2026】
 スピードワゴン小沢復帰後の楽屋、
 キングオブコント準優勝コンビの解散ステージ舞台裏など、
@@ -15411,9 +15760,15 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1845_s3_p312/thumb001.png" />
 	</programme>
 	<programme channel="special-plus" start="20261225123000 +0000" stop="20261225130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
+		<title>ももいろ歌合戦2025 振り返りダイジェスト｜今年も大晦日に無料生放送が決定！</title>
+		<desc>ももいろクローバーZが超豪華出場者とともにお届けする、大晦日恒例の音楽の祭典『ももいろ歌合戦』
+今年も12月31日(木)ひる11時30分から、7時間以上にわたる無料生放送が決定！
+10回目を迎える今回も日本を代表する大御所や最新トレンドを抑えた話題のアーティストたちがジャンルの垣根を越えて続々と登場。
+1日限りの豪華パフォーマンスをお見逃しなく！
+
+今年の歌合戦をもっと楽しむために、大反響を呼んだ昨年のアイドルメドレーの模様を振り返ろう！
+全アーティストのパフォーマンスは、ABEMAにて無料見逃し配信中！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/351-9_s200_p1001/thumb001.png" />
 	</programme>
 	<programme channel="special-plus" start="20261225130000 +0000" stop="20261225140000 +0000">
 		<title>しくじり先生 俺みたいになるな!!#361</title>
@@ -15509,10 +15864,15 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p8/thumb001.png" />
 	</programme>
-	<programme channel="special-plus" start="20261226053100 +0000" stop="20261226075000 +0000">
+	<programme channel="special-plus" start="20261226053100 +0000" stop="20261226054600 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
+	</programme>
+	<programme channel="special-plus" start="20261226054600 +0000" stop="20261226075000 +0000">
+		<title>釣りバカ日誌19 ようこそ!鈴木建設御一行様</title>
+		<desc>会長になって相変わらず多忙なスーさんこと鈴木一之助(三國連太郎)。一方、相変わらず会社より釣りが命、元気が取り柄のハマちゃんこと浜崎伝助(西田敏行)。ある日、ハマちゃんが会社の健康診断にひっかかった。胃カメラを飲む、飲まないの大騒ぎとなり、総務部の派遣社員、河井波子(常盤貴子)はお手上げ。そんなやりとりを見過ごせず声をかけたのが、伝助の新しい部下・高田大輔(山本太郎)だった。実は大輔は大企業・高田製薬の御曹司なのだが、親の七光りを嫌う生真面目な若者で、一之助も大いに期待している存在だった。そんな中、ハマちゃんは部下の大輔ら営業三課の仲間たちと大分県へ社員旅行に出かける。旅行の幹事は波子。ハマちゃんは波子の兄、康平(竹内 力)が漁師だと知り、「釣りのついでに社員旅行に参加する」という本末転倒な誓いを胸にさっそく釣りの手配を頼むのだが・・・!?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-64_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="special-plus" start="20261226075000 +0000" stop="20261226100000 +0000">
 		<title>裏垢ウララカ #3~4</title>
@@ -15554,7 +15914,93 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 果たして勝利を手にするのは!?</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2028_s3_p1/thumb001.png" />
 	</programme>
-	<programme channel="special-plus" start="20261226125500 +0000" stop="20261227120000 +0000">
+	<programme channel="special-plus" start="20261226125500 +0000" stop="20261226125800 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
+	</programme>
+	<programme channel="special-plus" start="20261226125800 +0000" stop="20261226140000 +0000">
+		<title>裏垢ウララカ#4：リュウジが大炎上の真相激白&amp;アンミカ衝撃の気絶エピソード</title>
+		<desc>麒麟川島MC！""SNS""トークバラエティ
+「姓名判断気にするやつ頭悪すぎ。何の科学的根拠も無い！」
+「炎上って失言したヤツより、広めて小銭稼いでる奴らが悪くない！？」
+「アナタにとって一番可愛い存在でいたいって言ってる女、脳みそお花畑ですか？」
+「知らない魚や肉食べて食通ぶってるヤツ何？マグロとカルビが至高だから」
+
+ついSNSで本音を言ってしまうと、すぐに炎上してしまうこの時代。
+そんな世の中だからこそ、豪華芸能人ゲストが抱える本音を“番組専用の裏垢”に匿名で投稿！
+SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸々なトークを繰り広げる。
+
+普段は言えない思いを吐き出して、最後は必ずウララカな気持ちになるトークバラエティ番組、開宴！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2067_s1_p8/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261226140000 +0000" stop="20261226153000 +0000">
+		<title>鶴瓶＆ナイナイの英語禁止ボウリング2024【1/1 23時~鶴ナイ2027放送】</title>
+		<desc>伝説の「元祖英語禁止ボウリング」が今年も復活！
+伊藤英明が始球式に登場し、豪華すぎる元祖英語禁止ボウリング2024！
+さらに今年はこれまでよりもさらにお色気ご褒美がパワーアップし、一同大興奮！
+お正月からとびきりのお笑いをお届けします！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1612_s2024_p10/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261226153000 +0000" stop="20261226210000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
+	</programme>
+	<programme channel="special-plus" start="20261226210000 +0000" stop="20261227012500 +0000">
+		<title>恋愛病院 #1~4【2026年人気バラエティ】</title>
+		<desc>本気の恋を忘れたワケあり男女10人の
+恋愛だけに向き合う2泊3日のリハビリ生活がスタート。
+
+集められた石丸伸二ら異色の参加メンバーたちの恋模様は
+各々が持つ『恋人に求める秘密の絶対条件』を隠しながら進んでいく...
+
+彼らへのリハビリとして、突如処方される「おくすり」
+その中にはとんでもない劇薬も...!?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2055_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261227012500 +0000" stop="20261227034000 +0000">
+		<title>釣りバカ日誌20 ファイナル</title>
+		<desc>リストラに倒産、不況の波は一流ゼネコン・鈴木建設にも押し寄せていた。近年の業績悪化の中で、会長である一之助(三國連太郎)は、業績が回復するまで無期限で、給料を全額返還すると申し出て、堀田社長(鶴田忍)や秋山専務(加藤武)ら役員たちを驚かせる。その噂は社内外に広まり大騒ぎになり、常にマイペースの伝助(西田敏行)も、みち子(浅田美代子)にはっぱをかけられ、一之助のために一肌脱ごうと奮起し、得意の釣り人脈から、思いがけない大型受注に見事成功する。「会長賞」をもらった伝助は、一之助のいきつけの小料理屋に招待される。そこで紹介された美人女将・葉子(松坂慶子)は、一之助の亡き親友の娘だという。会社の経営状況、自身の老後や財産分与問題など、悩み多き一之助にとって、優しく労わってくれる葉子やその娘の裕美(吹石一恵)が、実の娘や孫以上に可愛く思えるのだった。「会長賞」のご褒美は「釣り休暇」。晴れて堂々と会社を休めることとなり、伝助と一之助は、久々に釣り旅行に出掛けることになった。行き先は、裕美が獣医として働く北海道!道東の雄大な自然の中、久しぶりの渓流釣りを楽しむ伝助と一之助だったが、旅館に戻ると、葉子から思いがけない相談を持ちかけられる。見知らぬ土地でひとり頑張っているとばかり思っていた裕美が、男性と同棲しており、しかも突然結婚したいと申し出たというのだ。相手は、牧場の跡取り息子・俊介(塚本高史)だという。一之助は、混乱する葉子をなだめ、伝助に両家の仲介を頼む。次の日の朝、一之助は葉子を伴い、亡き親友・沢村の墓参りに向かう。それは北海道旅行のもうひとつの目的でもあった。経営者として、家庭人として人生の分岐点に立つ一之助は、亡き親友の墓前で、今までの自分の人生、そしてこれからに思いを馳せるのだが...。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-65_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261227034000 +0000" stop="20261227050000 +0000">
+		<title>しくじり先生 青木マッチョ #348~349</title>
+		<desc>過去に大きな失敗を体験した“しくじり先生”が生徒たちにしくじった経験を教える反面教師バラエティ番組「しくじり先生」！今回も“しくじり先生”による熱血授業を開講します！次々飛び出す驚愕エピソードに教室が震撼！そして授業の最後には先生による熱いメッセージで教室は感動の嵐に！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/88-77_s1_p386/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261227050000 +0000" stop="20261227055500 +0000">
+		<title>#1：赤西仁の知られざる素顔が全開!! 三浦翔平ら豪華スターがゴルフで大激突!!</title>
+		<desc>豪華スターが集うゴルフバトル「STAR CHIP GOLF」シーズン3開幕!!
+赤西仁がついにABEMA初登場！
+三浦翔平、鈴木愛理、ダイアン津田、さらに韓国女子ツアー通算3勝のアン・シネプロも参戦！
+華麗なショットから珍プレーまで予測不能のゴルフバトルが繰り広げられる！
+
+二日酔いで登場した赤西仁、波乱の第1打の行方は!?
+さらに、仲良しすぎる三浦翔平＆赤西仁のプライベートトークも炸裂！
+普段は見られない知られざる素顔が明らかに!!
+
+豪華スターたちが笑って、叫んで、本気で勝負する！
+果たして勝利を手にするのは!?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2028_s3_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261227055500 +0000" stop="20261227080700 +0000">
+		<title>釣りバカ日誌20 ファイナル</title>
+		<desc>リストラに倒産、不況の波は一流ゼネコン・鈴木建設にも押し寄せていた。近年の業績悪化の中で、会長である一之助(三國連太郎)は、業績が回復するまで無期限で、給料を全額返還すると申し出て、堀田社長(鶴田忍)や秋山専務(加藤武)ら役員たちを驚かせる。その噂は社内外に広まり大騒ぎになり、常にマイペースの伝助(西田敏行)も、みち子(浅田美代子)にはっぱをかけられ、一之助のために一肌脱ごうと奮起し、得意の釣り人脈から、思いがけない大型受注に見事成功する。「会長賞」をもらった伝助は、一之助のいきつけの小料理屋に招待される。そこで紹介された美人女将・葉子(松坂慶子)は、一之助の亡き親友の娘だという。会社の経営状況、自身の老後や財産分与問題など、悩み多き一之助にとって、優しく労わってくれる葉子やその娘の裕美(吹石一恵)が、実の娘や孫以上に可愛く思えるのだった。「会長賞」のご褒美は「釣り休暇」。晴れて堂々と会社を休めることとなり、伝助と一之助は、久々に釣り旅行に出掛けることになった。行き先は、裕美が獣医として働く北海道!道東の雄大な自然の中、久しぶりの渓流釣りを楽しむ伝助と一之助だったが、旅館に戻ると、葉子から思いがけない相談を持ちかけられる。見知らぬ土地でひとり頑張っているとばかり思っていた裕美が、男性と同棲しており、しかも突然結婚したいと申し出たというのだ。相手は、牧場の跡取り息子・俊介(塚本高史)だという。一之助は、混乱する葉子をなだめ、伝助に両家の仲介を頼む。次の日の朝、一之助は葉子を伴い、亡き親友・沢村の墓参りに向かう。それは北海道旅行のもうひとつの目的でもあった。経営者として、家庭人として人生の分岐点に立つ一之助は、亡き親友の墓前で、今までの自分の人生、そしてこれからに思いを馳せるのだが...。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/319-65_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261227080700 +0000" stop="20261227090700 +0000">
+		<title>ナオキマンの都市伝説ワイドショー#10：観光地の裏側へ！大阪都市伝説バスツアー</title>
+		<desc>【大阪の実態を都市伝説視点で見たら…】
+日本人は立入禁止!?ベトナムビル
+道頓堀の底に眠る犯罪組織の証拠品!?
+裏取引の巣窟!?闇取引ホテル
+行けば2度なく!?人情と混沌の街
+
+※真実か否か判断するのはアナタです</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2025_s4_p10/thumb001.png" />
+	</programme>
+	<programme channel="special-plus" start="20261227090700 +0000" stop="20261227120000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
@@ -17965,27 +18411,27 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47785/thumb001.png" />
 	</programme>
 	<programme channel="news-plus" start="20261223000000 +0000" stop="20261223010000 +0000">
-		<title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
+		<title>参議院　政治改革に関する特別委員会</title>
 		<desc>会見映像が入り次第お送りします。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47786/thumb001.png" />
 	</programme>
 	<programme channel="news-plus" start="20261223010000 +0000" stop="20261223020000 +0000">
-		<title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
+		<title>参議院　政治改革に関する特別委員会</title>
 		<desc>会見映像が入り次第お送りします。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47787/thumb001.png" />
 	</programme>
 	<programme channel="news-plus" start="20261223020000 +0000" stop="20261223030000 +0000">
-		<title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
+		<title>参議院　政治改革に関する特別委員会</title>
 		<desc>会見映像が入り次第お送りします。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47788/thumb001.png" />
 	</programme>
 	<programme channel="news-plus" start="20261223030000 +0000" stop="20261223040000 +0000">
-		<title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
+		<title>参議院　政治改革に関する特別委員会</title>
 		<desc>会見映像が入り次第お送りします。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47789/thumb001.png" />
 	</programme>
 	<programme channel="news-plus" start="20261223040000 +0000" stop="20261223050000 +0000">
-		<title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
+		<title>参議院　政治改革に関する特別委員会</title>
 		<desc>会見映像が入り次第お送りします。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47790/thumb001.png" />
 	</programme>
@@ -17995,7 +18441,7 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47791/thumb001.png" />
 	</programme>
 	<programme channel="news-plus" start="20261223060000 +0000" stop="20261223070000 +0000">
-		<title>注目会見を逃さず生配信。最新ニュースも常時更新。</title>
+		<title>参議院　政治改革に関する特別委員会　定数削減法案採決へ</title>
 		<desc>会見映像が入り次第お送りします。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-102_s0_p47792/thumb001.png" />
 	</programme>
@@ -19647,9 +20093,9 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-13_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="asia-drama" start="20261226101000 +0000" stop="20261226112500 +0000">
-		<title>相続者たち 第1話【イ・ミンホ主演】</title>
-		<desc>ウンサンは母が用意してくれた結婚祝い金をアメリカにいる姉に直接渡すということを言い訳に、アメリカ行きの飛行機に乗る。しかし、アメリカで会った姉は結婚はおろかアルコール中毒のアメリカ人と同居しており、裏切られた気持ちのまま姉と再会し喧嘩した帰り道、笑えないような出来事からタンと出会うことになる...。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-13_s1_p1/thumb001.png" />
+		<title>ママ~最後の贈りもの~ 第1話【今日のイチオシ！】</title>
+		<desc>カナダで活躍する画家ステラ・ハンことハン・スンヒは、一人息子のグルを女手ひとつで育てるシングルマザー。グルを産んで以来、異国の地で必死に働き続けてきたスンヒだったが、末期の胃ガンであることが発覚し、韓国に帰る決意をする。一方、グルの父親であるムン・テジュは妻のソ・ジウンと娘のボナと幸せに暮らしていたが、ジウンの見栄が災いとなり、ボナの教育費と家のローンで家計は借金に借金を重ねる深刻な事態になっていた。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-301_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="asia-drama" start="20261226112500 +0000" stop="20261226120000 +0000">
 		<title>天使の選択 第1話【今日のイチオシ！】</title>
@@ -20974,14 +21420,14 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-268_s1_p13/thumb001.png" />
 	</programme>
 	<programme channel="asia-drama-4" start="20261225090000 +0000" stop="20261225104000 +0000">
-		<title>ステキな片想い 第2〜6話【今日のイチオシ！】</title>
-		<desc>イリョンに何か光るものを感じたセフンは事務所にスカウトするが、興味がないとあしらわれてしまう。断られる経験がないセフンはプライドを深く傷つけられるが、諦めきれずイリョンの後を追う。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/308-8_s1_p2/thumb001.png" />
-	</programme>
-	<programme channel="asia-drama-4" start="20261225104000 +0000" stop="20261225120500 +0000">
 		<title>屋根部屋のネコ 第2話</title>
 		<desc>借金取りに追われたギョンミンはジョンウンの部屋に転がり込み、迷惑がる彼女に「俺にだって住む権利はある。家賃の大半は俺の金だ」と主張。ある日、ジョンウンはギョンミンに誘われネックレスを選ぶことになる。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-97_s1_p2/thumb001.png" />
+	</programme>
+	<programme channel="asia-drama-4" start="20261225104000 +0000" stop="20261225120500 +0000">
+		<title>屋根部屋のネコ 第3話</title>
+		<desc>いいムードになった翌朝、2人は裸で目覚めて驚き、気まずくなる。ジョンウンは新聞配達のバイトを忘れかけて大目玉を食らい、急いで配達を終えて部屋に戻ると、ギョンミンは荷物ともども姿を消していた。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/462-97_s1_p3/thumb001.png" />
 	</programme>
 	<programme channel="asia-drama-4" start="20261225120500 +0000" stop="20261225154000 +0000">
 		<title>悲しき恋歌 第16〜18話</title>
@@ -22613,9 +23059,9 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-167_s1_p13/thumb001.png" />
 	</programme>
 	<programme channel="asia-loveromance" start="20261225163000 +0000" stop="20261225175500 +0000">
-		<title>守護天使 第1話</title>
-		<desc>ソウルの大学生ダソ(ソン・ヘギョ)は、施設で姉妹同然に育ったジョンウンを交通事故で失う。実はその事故は大手飲料メーカー“ウリ飲料”の後継をめぐる争いの中で起きたもので、そのカン会長の腹違いの弟、セヒョン(ユン・ダフン)が起こしたものだった。事故の加害者とされる一人息子を失ったウリ飲料のカン会長は、もう一人の息子であるテウン(キム・ミンジョン)の行方を捜し始める。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/472-178_s1_p1/thumb001.png" />
+		<title>今、別れの途中です 第2話</title>
+		<desc>ザ・ワンの創立30周年イベントに向けて準備を進めるデザインチーム。効果的な宣伝のため大人気インフルエンサーのヘリンにオファーをするが、要望の多さに悩まされる。結局、ヘリンをゲストから外すことにするが、代わりになるメインゲストがなかなか決まらず暗雲が立ち込める。そんな時、ヨンウンの状況を偶然知ったジェグクは、ヨンウンを手助けしようと彼女にないしょでとある人物に電話をかける。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-344_s1_p2/thumb001.png" />
 	</programme>
 	<programme channel="asia-loveromance" start="20261225175500 +0000" stop="20261225185000 +0000">
 		<title>夫婦の世界 第5話</title>
@@ -24025,9 +24471,12 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-96_s1_p15/thumb001.png" />
 	</programme>
 	<programme channel="k-world" start="20261223115700 +0000" stop="20261223120000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/k-world/logo.png" />
+		<title>ダイキン空気予報 12/23</title>
+		<desc>人々の生活をよりよくする空気をお届けしたい。
+そんな想いをコンセプトに、明日の天気と空気情報を毎日放送する天気予報番組。天気のことはもちろん、温度や湿度バランスから美容や集中度などにまつわる、お役立ち”空気”予報をお届けします！
+
+【提供】ダイキン工業</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p267/thumb001.png" />
 	</programme>
 	<programme channel="k-world" start="20261223120000 +0000" stop="20261223141000 +0000">
 		<title>Shine on in Seoul #1〜4</title>
@@ -24154,10 +24603,73 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 		<desc>低音ボイスで魅了するフィリックスと、ブレない男チャンビンが参戦!スタイル光るモーニングコールから作曲時のエピソード、チーム内で起こったビタミン事件など、ここだけのトークが盛りだくさん!”お客様、サロンドリップにいらっしゃいませ!”</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p12/thumb001.png" />
 	</programme>
-	<programme channel="k-world" start="20261224190000 +0000" stop="20261225130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/k-world/logo.png" />
+	<programme channel="k-world" start="20261224190000 +0000" stop="20261224205000 +0000">
+		<title>三食ごはん 高敞編(コチャン) #3</title>
+		<desc>新しい家族がやってきた。ホジュンの誕生日プレゼントのように生まれた12羽のアヒル。田んぼの苗のように、すくすく成長するアヒルたち。そのかわいいしぐさに笑顔の花が咲く。三食ハウスの部署は、ヘジンが率いる設置部と食材を支配するスンウォンの料理部。果たしてホジュンとジュヒョクが志願した部署はどこか?三食ファミリーは初めての外食、買い物、レジャーに興じるが、終わりなき散財の結末は...</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-8_s1_p3/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261224205000 +0000" stop="20261224222000 +0000">
+		<title>知ってるお兄さん #21（Red Velvet出演回）</title>
+		<desc>【出演者】Red Velvet【韓国放送日】2016/4/23
+レギュラー陣独自の方法でゲストの素を引き出す「知ってるお兄さん」!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-24_s1_p10/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261224222000 +0000" stop="20261224235500 +0000">
+		<title>三食ごはん 漁村編 #8</title>
+		<desc>最後のメニューは回転ずしとシーフードピザ。豊富な海産物と精巧な技術が必要だ。冒険者ヘジン、料理王スンウォン、そして最強のアシスタントであるホジュンとチュ・ソンフンの4人による島で最後の晩さんだ。ソンフンは意外にも、娘の離乳食作りで熟達した包丁さばき、折り紙で鍛えた繊細な看板製作の技を見せる。一方、今まで磯釣りに成功していないヘジンは、決着をつけるべく最後の釣りざおを振るう。厳寒の中でも諦めない熱血釣り師の結末は...</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-9_s1_p8/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261224235500 +0000" stop="20261225015500 +0000">
+		<title>見習い社長の営業日誌 #3</title>
+		<desc>営業2日目、店を手伝うためにパク・ボヨンがやって来た。バイトの経験があり、よく気が利くボヨンは、お会計や接客など何でも上手にこなす。昼頃に常連客のおばあさんたちが来店する。しかし歯が悪いおばあさんたちに出せるつまみがなくて、テヒョンは頭を悩ませる。夕食の営業が始まり、ヤマメの養魚場を運営している夫婦が来店する。ヤマメなら軟らかくて食べやすいので、テヒョンはメニューに加えようかと考えるが...</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-346_s1_p3/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225015500 +0000" stop="20261225034000 +0000">
+		<title>車輪のついた家3 #7</title>
+		<desc>夕飯のあと夜の山へ散歩に行くヒョンチョルとウヒ。翌朝もヒョンチョルの提案で朝から山へ散歩に行く。眠い目をこすりながら散歩をするが、色づいた木々を眺めてすっかり癒やされる。ケジャンやアミの塩辛のチゲなどの朝食を堪能したあと海辺の庭へと移動する。目の前に広がる海で釣りを楽しむことにする5人。釣りが初めての若者3人と、釣りが得意なヒウォン、そして苦手なドンイル。果たして釣りの結果は?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-376_s3_p7/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225034000 +0000" stop="20261225051000 +0000">
+		<title>三食ごはん 山村編 #10</title>
+		<desc>ソジュンが二重跳びに挑戦し1万ウォンをゲットしたあと、前跳びに挑戦するジョンア。しかし結果は惜しくも8回で失敗。翌日、失ったお金を取り戻すため再挑戦することに。昼食のメニューはキムチそうめん。火を起こすソダムのそばに立ち、日よけになるソジュン。ソジュンの優しさにより昼食の準備もはかどる。夕食は、ソジュンが持ってきたステーキと明太子パスタ。「ユン食堂」の調理補助だったソジュンがメインシェフを務める。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-95_s1_p10/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225051000 +0000" stop="20261225062500 +0000">
+		<title>歩いてチケッティング #11〜12</title>
+		<desc>車中泊5日目の4人は少々疲れ気味。そんな4人にホテル宿泊と自由時間の許可が!条件はクイーンズタウンに移動し、ジェットボートミッションをクリアすること。スリル満点のボートで気絶寸前になるが...。ミッションの結果はいかに?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/743-30_s1_p11/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225062500 +0000" stop="20261225080500 +0000">
+		<title>三食ごはん 旌善編(チョンソン) #3</title>
+		<desc>畑にトウモロコシを植える作業が始まる。テギョンはシネがいて幸せいっぱい、まるで新婚夫婦のラブストーリーのよう...。彼らを羨ましげに眺める老夫婦はソジンとグァンギュ。晩才(マンジェ)島にチャおばさんがいるなら、玉筍峰には“パクチャングム”がいる。瞬く間にタレを作るパクチャングムことパク・シネ。そして、ついに念願のオーブンが完成。緊張するソジンの前に現れたのは歴代最高ビジュアルのパン。その最初のパンの味は...</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-27_s1_p3/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225080500 +0000" stop="20261225091000 +0000">
+		<title>1/9(土)、1/10(日) GDA放送記念!歴代受賞8組のパフォーマンス集!</title>
+		<desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
+2022年は、韓国・高尺スカイドームで開催。
+BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
+果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20070/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225091000 +0000" stop="20261225110000 +0000">
+		<title>三食ごはん 漁村編5 #1</title>
+		<desc>新型コロナウイルス感染拡大防止のため、離島にある三食ハウスへやって来た3人。島に着くなり、雨に打たれながらも、チャシェフは毎度おなじみのお手製キムチを漬け始める。初日の昼食メニューは、雨の日にぴったりなすいとんに決定。ホジュンが生地作りを担当し、スンウォンがだし汁を作り、ヘジンが火を起こす。しかし雨足がどんどん強まってきて...</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/193-200_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225110000 +0000" stop="20261225121000 +0000">
+		<title>【独占配信】ジャストメイクアップ2</title>
+		<desc>スペシャルゲストの登場でさらに熱くなったステージ。
+誰もが知る曲をメイクアップで表現するミッションが与えられる中、アーティストたちの想像を超えるメイクアップ対決が繰り広げられる。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-33_s1_p3/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225121000 +0000" stop="20261225130000 +0000">
+		<title>1/9(土)、1/10(日) GDA放送記念!歴代受賞6組のパフォーマンス集!</title>
+		<desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
+2022年は、韓国・高尺スカイドームで開催。
+BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
+果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20060/thumb001.png" />
 	</programme>
 	<programme channel="k-world" start="20261225130000 +0000" stop="20261225132500 +0000">
 		<title>【独占配信】HYPE STAGE #8</title>
@@ -24169,6 +24681,55 @@ ABEMA公式SNSでの事前投票でコンセプトを決定するスペシャル
 
 ただ観るだけじゃない、あなたも一緒に参加して最高のステージを創り上げていく双方向エンタメ！ファンとアーティストがひとつになって完成させる、ワクワクが詰まった空間をお楽しみに！</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-33_s1_p4/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225132500 +0000" stop="20261225155500 +0000">
+		<title>乗り換え恋愛3 #16</title>
+		<desc>毎晩、Xの想いが他人に向かっているのを見るたびに、心が複雑になる。NEWに想いを表現するXを見て感じるこの感情は、嫉妬なのだろうか?そしてその夜、本心メールで投げた小さな石が、大きな波を呼ぶのだが...</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-96_s1_p16/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225155500 +0000" stop="20261225163000 +0000">
+		<title>【1/9、10】 GDA放送記念!歴代受賞の女性アーティストのパフォーマンス集!</title>
+		<desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
+2022年は、韓国・高尺スカイドームで開催。
+BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
+果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20040/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225163000 +0000" stop="20261225181000 +0000">
+		<title>サロンドリップ #15</title>
+		<desc>弟のような愛らしさを持つウォンピルに癒され、親戚のようなソンジンに笑いが止まらない!DAY6の個性光るメンバーが登場し、不思議な空間になるサロンドリップは初めて!癒しと笑いで一石二鳥です!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/434-51_s1_p15/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225181000 +0000" stop="20261225184500 +0000">
+		<title>【1/9、10】 GDA放送記念!歴代受賞の男性アーティストのパフォーマンス集!</title>
+		<desc>ゴールデンディスクアワード (GDA) は、1年間、ファンたちに多くの愛を受けた大韓民国の大衆音楽を選定、表彰する韓国最大の音楽授賞式であり、1986年の第1回開催以来、公正性と客観性、権威が認められ「歌手たちが最も受賞したがる賞」と言われています。
+2022年は、韓国・高尺スカイドームで開催。
+BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティストが多数出演し、圧巻のパフォーマンスを披露!
+果たして栄光の「大賞」を受賞するのはどのアーティストか?</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/774-3_s1_p20050/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225184500 +0000" stop="20261225203000 +0000">
+		<title>三食ごはん 高敞編(コチャン) #4</title>
+		<desc>ハードな労働の日々は続く。チャおばさんは有名な遠浅の海岸で潮干狩り。正真正銘の貝に大興奮し、モグラのように砂浜を掘り返す。一方、草刈り機の“ペボリジ”でフル装備したヘジンは雑草と一勝負。アヒルたちも大きくなった水かきを伸ばして、草取りで活躍する。忙しい2人に代わって、ホジュンとジュヒョクは昼ごはんをうまく作ることができるのか?残り少ない生活費に三食ファミリーは不安にかられ、東奔西走する。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/504-8_s1_p4/thumb001.png" />
+	</programme>
+	<programme channel="k-world" start="20261225203000 +0000" stop="20261228110000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/k-world/logo.png" />
+	</programme>
+	<programme channel="k-world" start="20261228110000 +0000" stop="20261228113000 +0000">
+		<title>日本デビュー記念！ALPHA DRIVE ONEのワンダフルデイズ</title>
+		<desc>【2027年1月日本デビュー決定！ALPHA DRIVE ONEの初冠番組！】
+グローバルオーディション番組『BOYS II PLANET』を経て結成、初のファンコンサートツアー『2026 ALPHA DRIVE ONE FAN-CON TOUR [STAR ROAD]』横浜公演では超満員で成功を収めたK-POPボーイズグループ・ALPHA DRIVE ONE。
+彼らの2027年1月27日の日本デビューを記念した初の冠番組が独占無料配信決定！
+
+日本・韓国でのロケで日本デビューに向けた様々な企画に挑戦する。
+大阪ロケでは日本ならではのゲームやクイズに挑戦。初めて見るALD1の姿が盛りだくさん！
+韓国ロケではALPHA DRIVE ONEのパーソナルな部分を深掘り。ALD1としてのデビュー前後の秘話など...
+
+全8話でALLYZにALPHA DRIVE ONEの魅力と愛を存分にお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-33_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="drama" start="20261215142500 +0000" stop="20261215152000 +0000">
 		<title>ドクターX～外科医・大門未知子～（2019）第8話【無料2日間】</title>
@@ -30045,9 +30606,12 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-1_s5_p100000/thumb001.png" />
 	</programme>
 	<programme channel="mahjong" start="20261223145700 +0000" stop="20261223150000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
+		<title>ダイキン空気予報 12/23</title>
+		<desc>人々の生活をよりよくする空気をお届けしたい。
+そんな想いをコンセプトに、明日の天気と空気情報を毎日放送する天気予報番組。天気のことはもちろん、温度や湿度バランスから美容や集中度などにまつわる、お役立ち”空気”予報をお届けします！
+
+【提供】ダイキン工業</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/221-115_s7_p267/thumb001.png" />
 	</programme>
 	<programme channel="mahjong" start="20261223150000 +0000" stop="20261223180100 +0000">
 		<title>第12回 女流モンド杯 #7,8</title>
@@ -30472,7 +31036,13 @@ https://abema.tv/video/title/444-15?s=444-15_s40
 12月22日の対戦はKADOKAWAサクラナイツvs渋谷ABEMASvsTEAM RAIDEN / 雷電vsU-NEXT Pirates</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/444-15_s10_p93/thumb001.png" />
 	</programme>
-	<programme channel="mahjong" start="20261229163600 +0000" stop="20261230090000 +0000">
+	<programme channel="mahjong" start="20261229163600 +0000" stop="20261229193700 +0000">
+		<title>モンド麻雀プロリーグ12/13 第7回名人戦 #1,2</title>
+		<desc>モンドTV麻雀プロリーグの3大タイトル戦のひとつ「名人戦」。 選抜された百戦錬磨のベテランプロ(over50age)8名による、円熟の技と巧みな心理戦。それぞれの個性にあふれた戦術が、競技の枠を超えたドラマを生み出す。 予選14戦(各自7戦)の、合計獲得ポイント上位4名が決勝進出!決勝はスコアー持越しなしの2戦勝負で争われ、『第7回名人戦』の覇者を決める!!優勝者には、麻雀プロリーグの最高タイトル戦、『王座決定戦』の出場権が与えられます。
+「予選第1戦」 対局者:荒正義×土田浩翔×新津潔×森山茂和 解説:前原雄大</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/726-2_s7_p1/thumb001.png" />
+	</programme>
+	<programme channel="mahjong" start="20261229193700 +0000" stop="20261230090000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/mahjong/logo.png" />
@@ -33789,12 +34359,12 @@ K-1黄金階級、-70kgの世界一が横浜で決まる!
 ぜひ「ABEMA」にて無料でお楽しみください!</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-152_s10000_p6/thumb001.png" />
 	</programme>
-	<programme channel="fighting-sports" start="20261228070000 +0000" stop="20261229034500 +0000">
+	<programme channel="fighting-sports" start="20261228070000 +0000" stop="20261229040000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png" />
 	</programme>
-	<programme channel="fighting-sports" start="20261229034500 +0000" stop="20261229130000 +0000">
+	<programme channel="fighting-sports" start="20261229040000 +0000" stop="20261229130000 +0000">
 		<title>K-1 WORLD MAX 2026</title>
 		<desc>12月29日(火)、横浜BUNTAIで開催される本大会を
 ABEMAにて全試合「無料」生中継!
@@ -33989,6 +34559,186 @@ ABEMAプレミアムに登録で、PPVチケットが割引で購入できます
 		<title>RIZIN.40</title>
 		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p9/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261224214300 +0000" stop="20261224223300 +0000">
+		<title>シェイドゥラエフ【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p136/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261224223300 +0000" stop="20261225021800 +0000">
+		<title>RIZIN.45【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p14/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261225021800 +0000" stop="20261225060300 +0000">
+		<title>RIZIN.45【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p14/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261225060300 +0000" stop="20261225144200 +0000">
+		<title>RIZIN.45</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p12/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261225144200 +0000" stop="20261225204700 +0000">
+		<title>RIZIN.45</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p13/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261225204700 +0000" stop="20261225215300 +0000">
+		<title>朝倉未来 / ルイス・グスタボ【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p124/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261225215300 +0000" stop="20261226015500 +0000">
+		<title>RIZIN.49【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p40/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261226015500 +0000" stop="20261226100000 +0000">
+		<title>RIZIN.49</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p39/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261226100000 +0000" stop="20261226113000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/rizin/logo.png" />
+	</programme>
+	<programme channel="rizin" start="20261226113000 +0000" stop="20261226130000 +0000">
+		<title>YA-MAN【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p113/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261226130000 +0000" stop="20261226210500 +0000">
+		<title>RIZIN.49</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p39/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261226210500 +0000" stop="20261226230000 +0000">
+		<title>朝倉未来【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p4/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261226230000 +0000" stop="20261227024000 +0000">
+		<title>RIZIN師走の超強者祭り【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261227024000 +0000" stop="20261227100000 +0000">
+		<title>RIZIN師走の超強者祭り</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261227100000 +0000" stop="20261227113000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/rizin/logo.png" />
+	</programme>
+	<programme channel="rizin" start="20261227113000 +0000" stop="20261227130000 +0000">
+		<title>鈴木千裕【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p57/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261227130000 +0000" stop="20261227202000 +0000">
+		<title>RIZIN師走の超強者祭り</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261227202000 +0000" stop="20261227210000 +0000">
+		<title>シェイドゥラエフ【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p178/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261227210000 +0000" stop="20261228000000 +0000">
+		<title>超RIZIN</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228000000 +0000" stop="20261228024000 +0000">
+		<title>超RIZIN.3【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228024000 +0000" stop="20261228030000 +0000">
+		<title>ルイス・グスタボ【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p186/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228030000 +0000" stop="20261228060000 +0000">
+		<title>超RIZIN</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228060000 +0000" stop="20261228084000 +0000">
+		<title>超RIZIN.3【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228084000 +0000" stop="20261228090000 +0000">
+		<title>朝倉未来 / 青木真也【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p187/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228090000 +0000" stop="20261228120000 +0000">
+		<title>超RIZIN</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p2/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228120000 +0000" stop="20261228144000 +0000">
+		<title>超RIZIN.3【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p29/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228144000 +0000" stop="20261228182000 +0000">
+		<title>RIZIN師走の超強者祭り【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p59/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228182000 +0000" stop="20261228204500 +0000">
+		<title>シェイドゥラエフ / 秋元強真【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p120/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261228204500 +0000" stop="20261229010500 +0000">
+		<title>RIZIN男祭り【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p46/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261229010500 +0000" stop="20261229054000 +0000">
+		<title>超RIZIN.4 真夏の喧嘩祭り【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p57/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261229054000 +0000" stop="20261229100000 +0000">
+		<title>RIZIN男祭り【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p46/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261229100000 +0000" stop="20261229143500 +0000">
+		<title>超RIZIN.4 真夏の喧嘩祭り【後半】</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p57/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261229143500 +0000" stop="20261229193500 +0000">
+		<title>超RIZIN.5 浪速の超復活祭り</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p67/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261229193500 +0000" stop="20261229220000 +0000">
+		<title>シェイドゥラエフ / 秋元強真【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p118/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261229220000 +0000" stop="20261230052000 +0000">
+		<title>RIZIN師走の超強者祭り</title>
+		<desc>大晦日を前に、あの大会をもう一度。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』に向けて、RIZINの過去大会をお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5500_p58/thumb001.png" />
+	</programme>
+	<programme channel="rizin" start="20261230052000 +0000" stop="20261230063000 +0000">
+		<title>ルイス・グスタボ / 朝倉未来【超RIZIN.6出場選手】</title>
+		<desc>大晦日をもっと楽しむために。12月31日(木)『超RIZIN.6 師走の尾張名古屋下剋上祭り』出場選手の激闘を厳選してお届け！</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/610-3_s5000_p4/thumb001.png" />
 	</programme>
 	<programme channel="njpw" start="20261215130000 +0000" stop="20261215153000 +0000">
 		<title>SUPER Jr. TAG LEAGUE 2026 10.24</title>
@@ -34285,10 +35035,80 @@ ABEMAプレミアムに登録で、PPVチケットが割引で購入できます
 		<desc>第6試合 BEST OF THE SUPER Jr.33 Bブロック公式戦 YOH vs 金丸義信 | 2026/5/30 BEST OF THE SUPER Jr.33 富山・高岡テクノドーム</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1866597217661958950/thumb001.png" />
 	</programme>
-	<programme channel="njpw" start="20261223190000 +0000" stop="20261225130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
+	<programme channel="njpw" start="20261223190000 +0000" stop="20261223224000 +0000">
+		<title>G1 CLIMAX 36 2026.7.18</title>
+		<desc>第1試合 矢野通＆中原大誠 vs ウルフアロン＆松本達哉 | 2026/7/18 G1 CLIMAX 36 北海道・北海道立総合体育センター 北海きたえーる</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1871040177716693627/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261223224000 +0000" stop="20261223230000 +0000">
+		<title>ゲイブ・キッド / 上村優也【2026年出場試合】</title>
+		<desc>第6試合 G1 CLIMAX 36 Bブロック公式戦 ウルフアロン vs ゲイブ・キッド | 2026/7/22 G1 CLIMAX 36 新潟・アオーレ長岡</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1871412842631634164/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261223230000 +0000" stop="20261224022500 +0000">
+		<title>G1 CLIMAX 36 2026.7.19</title>
+		<desc>第1試合 後藤洋央紀＆松本達哉 vs ジェイク・リー＆ゼイン・ジェイ | 2026/7/19 G1 CLIMAX 36 北海道・北海道立総合体育センター 北海きたえーる</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1871119768100160284/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224022500 +0000" stop="20261224031500 +0000">
+		<title>ウルフアロン / ボルチン・オレッグ【2026年出場試合】</title>
+		<desc>第5試合 スペシャルシングルマッチ ボルチン・オレッグ vs ハートリー・ジャクソン | 2026/2/2 Road to THE NEW BEGINNING 東京・後楽園ホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1856011263065740375/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224031500 +0000" stop="20261224073500 +0000">
+		<title>レスリングどんたく 2025 5.4</title>
+		<desc>第0試合 田口隆祐＆村島克哉 vs 佐々木日田丸＆ジェット･ウィー | 2025/5/4 レスリングどんたく 2025 福岡・福岡国際センター</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831167894267827004/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224073500 +0000" stop="20261224130000 +0000">
+		<title>WRESTLE KINGDOM 14 (2020)</title>
+		<desc>第1試合 獣神サンダー・ライガー引退試合Ⅱ 獣神サンダー・ライガー＆佐野直喜 vs 高橋ヒロム＆リュウ・リー | 2020/1/5 WRESTLE KINGDOM 14 in 東京ドーム 東京・東京ドーム</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1812597520628417721/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224130000 +0000" stop="20261224170000 +0000">
+		<title>G1 CLIMAX 36 2026.8.16</title>
+		<desc>第1試合 YOSHI-HASHI＆エル・デスペラード＆田口隆祐＆安田優虎 vs 高橋裕二郎＆DOUKI＆SHO＆金丸義信 | 2026/8/16 G1 CLIMAX 36 東京・両国国技館</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1873659992835906224/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224170000 +0000" stop="20261224190000 +0000">
+		<title>YOH / SHO【2026年出場試合】</title>
+		<desc>第5試合 スペシャルシングルマッチ 藤田晃生 vs SHO | 2026/1/19 Road to THE NEW BEGINNING 東京・後楽園ホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1854745417199588122/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224190000 +0000" stop="20261224222500 +0000">
+		<title>G1 CLIMAX 36 2026 7.19</title>
+		<desc>第1試合 後藤洋央紀＆松本達哉 vs ジェイク・リー＆ゼイン・ジェイ | 2026/7/19 G1 CLIMAX 36 北海道・北海道立総合体育センター 北海きたえーる</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1871119768100160284/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224222500 +0000" stop="20261224230000 +0000">
+		<title>ザック・セイバーJr. / エチセロ【2026年出場試合】</title>
+		<desc>第2試合 ゼイン・ジェイ vs エチセロ | 2026/2/18 CMLL FANTASTICA MANIA 2026 東京・国立代々木競技場</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1857457617401108877/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261224230000 +0000" stop="20261225020500 +0000">
+		<title>G1 CLIMAX 36 2026.7.21</title>
+		<desc>第1試合 矢野通＆中原大誠 vs 成田蓮＆ディック東郷 | 2026/7/21 G1 CLIMAX 36 宮城・仙台サンプラザホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1871317242984391086/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225020500 +0000" stop="20261225040000 +0000">
+		<title>辻陽太 / ケニー・オメガ【出場試合】</title>
+		<desc>第6試合 IWGPジュニアヘビー級選手権試合 田口隆祐 vs ケニー・オメガ | 2015/1/4 WRESTLE KINGDOM 9 in 東京ドーム 東京・東京ドーム</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1812222047446493590/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225040000 +0000" stop="20261225064000 +0000">
+		<title>BEST OF THE SUPER Jr.32 2025.5.10</title>
+		<desc>第1試合 ニンジャ・マック＆村島克哉 vs ロビー・エックス＆石森太二 | 2025/5/10 BEST OF THE SUPER Jr.32 千葉・YohaSアリーナ ～本能に、感動を。～ （千葉公園総合体育館）</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831717099826720143/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225064000 +0000" stop="20261225080000 +0000">
+		<title>ゲイブ・キッド / 上村優也【2026年出場試合】</title>
+		<desc>第8試合 G1 CLIMAX 36 Bブロック公式戦 HENARE vs ゲイブ・キッド | 2026/8/2 G1 CLIMAX 36 福岡・福岡国際センター</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1872411770937211108/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225080000 +0000" stop="20261225130000 +0000">
+		<title>WRESTLE KINGDOM 15 (2021)</title>
+		<desc>第0試合『KOPW 2021』進出権争奪ニュージャパンランボー | 2021/1/4 WRESTLE KINGDOM 15 in 東京ドーム 東京・東京ドーム</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1814829962859894764/thumb001.png" />
 	</programme>
 	<programme channel="njpw" start="20261225130000 +0000" stop="20261225140000 +0000">
 		<title>1.4まで待てない！クリスマスどころじゃないよスペシャル</title>
@@ -34299,6 +35119,936 @@ ABEMAプレミアムに登録で、PPVチケットが割引で購入できます
 
 1972年、アントニオ猪木が旗揚げした新日本プロレスは、日本で長い歴史を誇るプロレス団体。「ストロング・スタイル」という熱く激しい闘いを旗印に80年代、90年代には一大プロレス・ブームを巻き起こし、常に日本プロレス界のド真ん中で業界を牽引してきた。現在は日本だけでなく世界中から注目を集めているプロレス団体。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-450_s10000_p3/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225140000 +0000" stop="20261225180000 +0000">
+		<title>レスリングどんたく2025 初日(2025)</title>
+		<desc>第0試合 村島克哉 vs 永井大貴 | 2025/5/3 レスリングどんたく 2025 福岡・福岡国際センター</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831088291488580994/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225180000 +0000" stop="20261225190000 +0000">
+		<title>YOH / SHO【2026年出場試合】</title>
+		<desc>第8試合 IWGPジュニアヘビー級選手権試合 YOH vs DOUKI | 2026/4/2 Road to SAKURA GENESIS 2026 東京・後楽園ホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1861360729862644431/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225190000 +0000" stop="20261225220500 +0000">
+		<title>G1 CLIMAX 36 2026.7.21</title>
+		<desc>第1試合 矢野通＆中原大誠 vs 成田蓮＆ディック東郷 | 2026/7/21 G1 CLIMAX 36 宮城・仙台サンプラザホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1871317242984391086/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225220500 +0000" stop="20261225230000 +0000">
+		<title>ウルフアロン / ボルチン・オレッグ【2026年出場試合】</title>
+		<desc>第6試合 NEW JAPAN CUP 2026 1回戦 ボルチン・オレッグ vs エル・ファンタズモ | 2026/3/5 NEW JAPAN CUP 2026 東京・後楽園ホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1858820698654967816/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261225230000 +0000" stop="20261226034300 +0000">
+		<title>G1 CLIMAX 36 2026.8.15</title>
+		<desc>第1試合 後藤洋央紀＆YOSHI-HASHI＆安田優虎＆中原大誠 vs HENARE＆グレート-O-カーン＆フランシスコ・アキラ＆ジェイコブ・オースティン・ヤング | 2026/8/15 G1 CLIMAX 36 東京・両国国技館</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1873569533456106158/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226034300 +0000" stop="20261226034500 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
+	</programme>
+	<programme channel="njpw" start="20261226034500 +0000" stop="20261226040000 +0000">
+		<title>YOH / SHO【2026年出場試合】</title>
+		<desc>第3試合 BEST OF THE SUPER Jr.33 Bブロック公式戦 YOH vs ジェイコブ・オースティン・ヤング | 2026/5/16 BEST OF THE SUPER Jr.33 東京・エスフォルタアリーナ八王子</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1865337334642470611/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226040000 +0000" stop="20261226080000 +0000">
+		<title>レスリングどんたく2025 5.3</title>
+		<desc>第0試合 村島克哉 vs 永井大貴 | 2025/5/3 レスリングどんたく 2025 福岡・福岡国際センター</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831088291488580994/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226080000 +0000" stop="20261226090000 +0000">
+		<title>辻陽太 / ケニー・オメガ【出場試合】</title>
+		<desc>第4試合 IWGPジュニアヘビー級選手権試合 ケニー・オメガ vs KUSHIDA | 2016/1/4 WRESTLE KINGDOM 10 in 東京ドーム 東京・東京ドーム</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1812222047964616684/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226090000 +0000" stop="20261226130000 +0000">
+		<title>WRESTLE KINGDOM 15(2021)</title>
+		<desc>第1試合 『KOPW 2021』決定戦4WAYマッチ BUSHI vs 矢野通 vs チェーズ・オーエンズ vs バッドラック・ファレ | 2021/1/5 WRESTLE KINGDOM 15 in 東京ドーム 東京・東京ドーム</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1812931796251110265/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226130000 +0000" stop="20261226172000 +0000">
+		<title>レスリングどんたく 2025 5.4</title>
+		<desc>第0試合 田口隆祐＆村島克哉 vs 佐々木日田丸＆ジェット･ウィー | 2025/5/4 レスリングどんたく 2025 福岡・福岡国際センター</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831167894267827004/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226172000 +0000" stop="20261226190000 +0000">
+		<title>ザック・セイバーJr. / エチセロ【2026年出場試合】</title>
+		<desc>第7試合 スペシャルシングルマッチ マスカラ・ドラダ vs エチセロ | 2026/2/26 CMLL FANTASTICA MANIA 2026 東京・後楽園ホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1858189476882933225/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226190000 +0000" stop="20261226234500 +0000">
+		<title>G1 CLIMAX 36 2026 8.15</title>
+		<desc>第1試合 後藤洋央紀＆YOSHI-HASHI＆安田優虎＆中原大誠 vs HENARE＆グレート-O-カーン＆フランシスコ・アキラ＆ジェイコブ・オースティン・ヤング | 2026/8/15 G1 CLIMAX 36 東京・両国国技館</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1873569533456106158/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261226234500 +0000" stop="20261227034500 +0000">
+		<title>G1 CLIMAX 36 2026.8.16</title>
+		<desc>第1試合 YOSHI-HASHI＆エル・デスペラード＆田口隆祐＆安田優虎 vs 高橋裕二郎＆DOUKI＆SHO＆金丸義信 | 2026/8/16 G1 CLIMAX 36 東京・両国国技館</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1873659992835906224/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261227034500 +0000" stop="20261227040000 +0000">
+		<title>ウルフアロン / ボルチン・オレッグ【2026年出場試合】</title>
+		<desc>第6試合 NEVER無差別級選手権試合 ウルフアロン vs 成田蓮 | 2026/2/11 THE NEW BEGINNING in OSAKA 大阪・大阪府立体育会館（エディオンアリーナ大阪）</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1856816546182387843/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261227040000 +0000" stop="20261227082000 +0000">
+		<title>レスリングどんたく2025 5.4</title>
+		<desc>第0試合 田口隆祐＆村島克哉 vs 佐々木日田丸＆ジェット･ウィー | 2025/5/4 レスリングどんたく 2025 福岡・福岡国際センター</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1831167894267827004/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261227082000 +0000" stop="20261227083500 +0000">
+		<title>ウルフアロン / ボルチン・オレッグ【2026年出場試合】</title>
+		<desc>第6試合 NEW JAPAN CUP 2026 1回戦 ウルフアロン vs ドン・ファレ | 2026/3/4 NEW JAPAN CUP 2026 東京・後楽園ホール</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1858730745232085802/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261227083500 +0000" stop="20261227130000 +0000">
+		<title>WRESTLE KINGDOM 16 (2022)</title>
+		<desc>第1試合 スペシャルシングルマッチ YOH VS SHO | 2022/1/4 WRESTLE KINGDOM 16 in 東京ドーム 東京・東京ドーム</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1812694873959911038/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261227130000 +0000" stop="20261227174000 +0000">
+		<title>KING OF PRO-WRESTLING 2026 10.12</title>
+		<desc>第1試合 後藤洋央紀＆松本達哉 vs 鷹木信悟＆永井大貴 | 2026/10/12 KING OF PRO-WRESTLING 2026 東京・両国国技館</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1878827841583503840/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261223090000 +0000" stop="20261223140000 +0000">
+		<title>NOAH “THE NEW YEAR” 2025.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2025年1月1日に開催された「ABEMA presents NOAH “THE NEW YEAR” 2025」の模様をお届け!
+
+ダブルメインイベント2 選手権試合
+清宮海斗 vs OZAWA
+
+ダブルメインイベント1 スペシャルシングルマッチ
+中邑真輔 vs 佐々木憂流迦
+
+GHCタッグ選手権試合
+丸藤正道&amp;杉浦貴 vs ジャック・モリス&amp;オモス
+
+GHCナショナル選手権試合
+征矢学 vs マサ北宮
+
+GHCジュニア選手権試合
+ダガ vs Eita
+
+シングルマッチ
+拳王 vs KENTA
+
+シングルマッチ
+イホ・デ・ドクトル・ワグナーJr. vs ガレノ
+
+シングルマッチ
+藤田和之 vs 小田嶋大樹
+
+8人タッグマッチ
+潮崎豪&amp;モハメド ヨネ&amp;小峠篤司&amp;大原はじめ vs 藤田和之&amp;石川修司&amp;遠藤哲哉&amp;ブラックめんそーれ
+
+GHCジュニアタッグ選手権試合 3WAYマッチ
+HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ・フジムラ
+
+ダークマッチ NOAH THE RUMBLE
+大和田侑 vs 晴斗希 vs 谷口周平 vs タダスケ vs 菊池悠斗 vs LJ・クリアリー vs サクソン・ハックスリー vs ゾザヤ vs 望月成晃 vs タイタス・アレクサンダー vs 井上雅央 vs ダンプ松本</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261223140000 +0000" stop="20261223172500 +0000">
+		<title>プロレスリング・ノア 横浜武道館大会 2026.3.8</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261223172500 +0000" stop="20261223204100 +0000">
+		<title>プロレスリング・ノア 名古屋金城ふ頭アリーナ大会 2026.4.12</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年4月12日に開催される「プロレスリング・ノア 名古屋金城ふ頭アリーナ大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261223204100 +0000" stop="20261223220000 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p100/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261223220000 +0000" stop="20261224012500 +0000">
+		<title>プロレスリング・ノア 横浜武道館大会 2026.3.8</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224012500 +0000" stop="20261224025400 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p103/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224025400 +0000" stop="20261224061000 +0000">
+		<title>プロレスリング・ノア 名古屋金城ふ頭アリーナ大会 2026.4.12</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年4月12日に開催される「プロレスリング・ノア 名古屋金城ふ頭アリーナ大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224061000 +0000" stop="20261224120000 +0000">
+		<title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224120000 +0000" stop="20261224133000 +0000">
+		<title>15分拡大！内藤！清宮！情熱！大晦日は誰を推す？注目レスラー続々登場SP</title>
+		<desc>これを見ればプロレスリング・ノアが分かる!NOAH TIMEが生放送になってスケールアップ!プロレスリング・ノアの旬な選手もゲスト出演!密着ドキュメント、ビギナー向けNOAH紹介コンテンツも激アツ!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-19_s10000_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224133000 +0000" stop="20261224135900 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年9月12日に後楽園ホールで開催される「LINEヤフー presents N-1 VICTORY 2026」をABEMAで生中継!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p112/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224135900 +0000" stop="20261224175400 +0000">
+		<title>プロレスリング・ノア インテックス大阪大会 2026.7.18</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年7月18日に開催される「プロレスリング・ノア on ABEMA インテックス大阪大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224175400 +0000" stop="20261224215400 +0000">
+		<title>“THE NEW YEAR” EVE 2026出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p110/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261224215400 +0000" stop="20261225014900 +0000">
+		<title>プロレスリング・ノア インテックス大阪大会 2026.7.18</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年7月18日に開催される「プロレスリング・ノア on ABEMA インテックス大阪大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261225014900 +0000" stop="20261225025400 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年6月16日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202606_p102/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261225025400 +0000" stop="20261225075900 +0000">
+		<title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
+
+メインイベント GHCヘビー級選手権試合
+(王者)内藤哲也 vs OZAWA
+
+セミファイナル GHCジュニアヘビー級選手権試合
+(王者)カイ・フジムラ vs ドラゴン・ベイン
+
+第7試合 GHCタッグ選手権試合 
+(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
+
+第6試合 GHCナショナル選手権試合 
+(王者)丸藤正道 vs ルイス・マンテ
+
+第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
+清宮海斗 Yoshiki Inamura vs 拳王 煌牙
+
+第4試合 GHC200選手権試合
+(王者)HAYATA vs 近藤修司
+
+第3試合 THE FINAL MAYBACH
+KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
+
+第2試合 4WAYタッグマッチ
+遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
+
+第1試合 GHCジュニアヘビー級タッグ選手権試合
+(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
+
+ダークマッチ
+小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261225075900 +0000" stop="20261225085500 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年1月11日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p131/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261225085500 +0000" stop="20261225140000 +0000">
+		<title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
+
+メインイベント GHCヘビー級選手権試合
+(王者)内藤哲也 vs OZAWA
+
+セミファイナル GHCジュニアヘビー級選手権試合
+(王者)カイ・フジムラ vs ドラゴン・ベイン
+
+第7試合 GHCタッグ選手権試合 
+(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
+
+第6試合 GHCナショナル選手権試合 
+(王者)丸藤正道 vs ルイス・マンテ
+
+第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
+清宮海斗 Yoshiki Inamura vs 拳王 煌牙
+
+第4試合 GHC200選手権試合
+(王者)HAYATA vs 近藤修司
+
+第3試合 THE FINAL MAYBACH
+KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
+
+第2試合 4WAYタッグマッチ
+遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
+
+第1試合 GHCジュニアヘビー級タッグ選手権試合
+(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
+
+ダークマッチ
+小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261225140000 +0000" stop="20261225190500 +0000">
+		<title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
+
+メインイベント GHCヘビー級選手権試合
+(王者)内藤哲也 vs OZAWA
+
+セミファイナル GHCジュニアヘビー級選手権試合
+(王者)カイ・フジムラ vs ドラゴン・ベイン
+
+第7試合 GHCタッグ選手権試合 
+(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
+
+第6試合 GHCナショナル選手権試合 
+(王者)丸藤正道 vs ルイス・マンテ
+
+第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
+清宮海斗 Yoshiki Inamura vs 拳王 煌牙
+
+第4試合 GHC200選手権試合
+(王者)HAYATA vs 近藤修司
+
+第3試合 THE FINAL MAYBACH
+KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
+
+第2試合 4WAYタッグマッチ
+遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
+
+第1試合 GHCジュニアヘビー級タッグ選手権試合
+(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
+
+ダークマッチ
+小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261225190500 +0000" stop="20261225205300 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>-</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202611_p104/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261225205300 +0000" stop="20261226024400 +0000">
+		<title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261226024400 +0000" stop="20261226030700 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p105/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261226030700 +0000" stop="20261226085800 +0000">
+		<title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261226085800 +0000" stop="20261226143000 +0000">
+		<title>DESTINATION 2022.7.16</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2022年6月8日に放送された「STAR NAVIGATION 2022」の模様を公開!
+
+第10試合 GHCヘビー級選手権 &lt;王者&gt;小島 聡 VS 拳王&lt;挑戦者&gt;
+
+第9試合 GHC Jr.ヘビー級選手権 &lt;王者&gt;HAYATA VS 吉岡世起&lt;挑戦者&gt;
+
+第8試合 GHCタッグ王座決定戦 マサ北宮&amp;稲村愛輝 VS 鈴木秀樹&amp;ティモシー・サッチャー
+
+第7試合 武藤敬司 VS 清宮海斗
+
+第6試合 潮崎 豪&amp;杉浦 貴&amp;藤田和之 VS 船木誠勝&amp;中嶋勝彦&amp;征矢 学
+
+第5試合 ロブ・ヴァン・ダム&amp;田中将斗 VS NOSAWA論外&amp;スペル・クレイジー
+
+第4試合 ニンジャ・マック VS ダンテ・レオン
+
+第3試合 小川良成&amp;進 祐哉 VS Eita&amp;鈴木鼓太郎
+
+第2試合 桜庭&amp;望月&amp;谷口&amp;稲葉&amp;岡田 VS イホ・デ・ドクトルワグナーJr.&amp;レネ・デュプリ&amp;サイモン・ゴッチ&amp;スタリオン・ロジャース&amp;アンソニー・グリーン
+
+第1試合 原田大輔&amp;小峠篤司&amp;YO-HEY&amp;エクストリーム・タイガー VS 近藤修司&amp;タダスケ&amp;大原はじめ&amp;Hi69</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s130_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261226143000 +0000" stop="20261226202000 +0000">
+		<title>KEIJI MUTO GRAND FINAL 2023.2.21</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2023年2月21日に開催された「KEIJI MUTO GRAND FINAL PRO―WRESTLING “LAST” LOVE~HOLDOUT~」の模様をお届け!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p207/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261226202000 +0000" stop="20261226234500 +0000">
+		<title>プロレスリング・ノア 横浜武道館大会 2026.3.8</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p1770020832/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261226234500 +0000" stop="20261227000800 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年1月11日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p134/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261227000800 +0000" stop="20261227060500 +0000">
+		<title>NOAH “THE NEW YEAR” 2022.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2022年1月1日に放送された「ABEMA presents NOAH "THE NEW YEAR" 2022」をABEMAで公開
+
+メインイベント GHCヘビー級選手権
+中嶋勝彦 vs 潮崎豪
+
+第九試合 GHCナショナル選手権
+拳王 vs 清宮海斗
+
+第八試合 6人タッグマッチ
+KENTA&amp;桜庭和志&amp;杉浦貴 vs 稲村愛輝&amp;稲葉大樹&amp;マサ北宮
+
+第七試合 GHCタッグ選手権
+丸藤正道&amp;武藤敬司 vs 望月成晃&amp;田中将斗
+
+第六試合 GHCジュニア・ヘビー級選手権
+HAYATA vs 小川良成
+
+第五試合 タッグマッチ
+ケンドー・カシン&amp;藤田和之 vs 日高郁人&amp;船木誠勝
+
+第四試合 8人タッグマッチ
+大原はじめ&amp;小峠篤司&amp;原田大輔&amp;ウルティモ・ドラゴン vs 鈴木鼓太郎&amp;YO-HEY&amp;Eita&amp;NOSAWA論外
+
+第三試合 タッグマッチ
+進祐哉&amp;吉岡世起 vs 亜烈破&amp;覇王
+
+第二試合 6人タッグマッチ
+齋藤彰俊&amp;モハメド ヨネ&amp;キング・タニー vs 仁王&amp;タダスケ&amp;征矢学
+
+第一試合 タッグマッチ
+岡田欣也&amp;宮脇純太 vs 矢野安崇&amp;藤村加偉</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261227060500 +0000" stop="20261227090000 +0000">
+		<title>DESTINATION 日本武道館大会第二部 2021.2.12</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2021年2月12日に行われた、約11年振りに戻ってきた”聖地”日本武道館での「ABEMA presents DESTINATION 2021 ~BACK TO BUDOKAN~第二部」の模様をABEMAで公開!
+
+メインイベント GHCヘビー級選手権試合
+潮崎 豪 vs 武藤敬司
+
+セミファイナル GHCナショナル選手権試合
+拳王 vs 船木誠勝
+
+第7試合 NOAH GENERATION
+丸藤正道&amp;秋山 準 vs 清宮海斗&amp;稲村愛輝
+
+第6試合 GHCジュニアヘビー級選手権試合
+原田大輔 vs 吉岡世起
+
+第5試合 GHCジュニアヘビー級タッグ選手権試合
+小川良成&amp;HAYATA vs 鈴木鼓太郎&amp;日高郁人</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-6_s30_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261227090000 +0000" stop="20261227145500 +0000">
+		<title>NOAH “THE NEW YEAR” 2022.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2022年1月1日に放送された「ABEMA presents NOAH "THE NEW YEAR" 2022」をABEMAで公開
+
+メインイベント GHCヘビー級選手権
+中嶋勝彦 vs 潮崎豪
+
+第九試合 GHCナショナル選手権
+拳王 vs 清宮海斗
+
+第八試合 6人タッグマッチ
+KENTA&amp;桜庭和志&amp;杉浦貴 vs 稲村愛輝&amp;稲葉大樹&amp;マサ北宮
+
+第七試合 GHCタッグ選手権
+丸藤正道&amp;武藤敬司 vs 望月成晃&amp;田中将斗
+
+第六試合 GHCジュニア・ヘビー級選手権
+HAYATA vs 小川良成
+
+第五試合 タッグマッチ
+ケンドー・カシン&amp;藤田和之 vs 日高郁人&amp;船木誠勝
+
+第四試合 8人タッグマッチ
+大原はじめ&amp;小峠篤司&amp;原田大輔&amp;ウルティモ・ドラゴン vs 鈴木鼓太郎&amp;YO-HEY&amp;Eita&amp;NOSAWA論外
+
+第三試合 タッグマッチ
+進祐哉&amp;吉岡世起 vs 亜烈破&amp;覇王
+
+第二試合 6人タッグマッチ
+齋藤彰俊&amp;モハメド ヨネ&amp;キング・タニー vs 仁王&amp;タダスケ&amp;征矢学
+
+第一試合 タッグマッチ
+岡田欣也&amp;宮脇純太 vs 矢野安崇&amp;藤村加偉</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261227145500 +0000" stop="20261227205000 +0000">
+		<title>NOAH “THE NEW YEAR” 2022.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2022年1月1日に放送された「ABEMA presents NOAH "THE NEW YEAR" 2022」をABEMAで公開
+
+メインイベント GHCヘビー級選手権
+中嶋勝彦 vs 潮崎豪
+
+第九試合 GHCナショナル選手権
+拳王 vs 清宮海斗
+
+第八試合 6人タッグマッチ
+KENTA&amp;桜庭和志&amp;杉浦貴 vs 稲村愛輝&amp;稲葉大樹&amp;マサ北宮
+
+第七試合 GHCタッグ選手権
+丸藤正道&amp;武藤敬司 vs 望月成晃&amp;田中将斗
+
+第六試合 GHCジュニア・ヘビー級選手権
+HAYATA vs 小川良成
+
+第五試合 タッグマッチ
+ケンドー・カシン&amp;藤田和之 vs 日高郁人&amp;船木誠勝
+
+第四試合 8人タッグマッチ
+大原はじめ&amp;小峠篤司&amp;原田大輔&amp;ウルティモ・ドラゴン vs 鈴木鼓太郎&amp;YO-HEY&amp;Eita&amp;NOSAWA論外
+
+第三試合 タッグマッチ
+進祐哉&amp;吉岡世起 vs 亜烈破&amp;覇王
+
+第二試合 6人タッグマッチ
+齋藤彰俊&amp;モハメド ヨネ&amp;キング・タニー vs 仁王&amp;タダスケ&amp;征矢学
+
+第一試合 タッグマッチ
+岡田欣也&amp;宮脇純太 vs 矢野安崇&amp;藤村加偉</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-11_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261227205000 +0000" stop="20261227215700 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p106/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261227215700 +0000" stop="20261228011500 +0000">
+		<title>プロレスリング・ノア 名古屋金城ふ頭アリーナ大会 2026.4.12</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年4月12日に開催される「プロレスリング・ノア 名古屋金城ふ頭アリーナ大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202604_p1772526908/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261228011500 +0000" stop="20261228023700 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年3月8日に開催される「プロレスリング・ノア 横浜武道館大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202603_p106/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261228023700 +0000" stop="20261228075700 +0000">
+		<title>NOAH “THE NEW YEAR” 2023.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2023年1月1日に放送された「ABEMA presents NOAH "THE NEW YEAR" 2023」の模様を公開!
+
+第11試合 スペシャル シングルマッチ
+グレート・ムタ vs SHINSUKE NAKAMURA
+
+第10試合 GHCヘビー級選手権試合
+清宮海斗 vs 拳王
+
+第9試合 GHCジュニアヘビー級タッグ選手権
+YO-HEY&amp;Kzy vs 小川良成&amp;Eita
+
+第8試合 GHCタッグ選手権試合
+杉浦貴&amp;小島聡 vs 丸藤正道&amp;KENTA
+
+第7試合 GHCジュニアヘビー級選手権
+AMAKUSA vs 宮脇純太
+
+第6試合 シングルマッチ
+ティモシー・サッチャー vs ジャック・モリス
+
+第5試合 8人タッグマッチ
+船木誠勝&amp;中嶋勝彦&amp;征矢学&amp;大原はじめ vs 馳 浩&amp;藤田和之&amp;ケンドー・カシン&amp;NOSAWA論外
+
+第4試合 6人タッグマッチ
+イホ・デ・ドクトル・ワグナーJr.&amp;小峠篤司&amp;吉岡世起 vs 望月マサアキ&amp;望月ススム&amp;望月ジュニア
+
+第3試合 6人タッグマッチ
+ニンジャ・マック&amp;ダンテ・レオン&amp;アレハンドロ vs 近藤修司&amp;タダスケ&amp;Hi69
+
+第2試合 6人タッグマッチ
+マサ北宮&amp;稲葉大樹&amp;稲村愛輝 vs モハメド ヨネ&amp;齋藤彰俊&amp;谷口周平
+
+第1試合  シングルマッチ
+矢野安崇 vs 小澤大嗣</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261228075700 +0000" stop="20261228144000 +0000">
+		<title>NOAH “THE NEW YEAR” 2024.1.2</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2024年1月2日に開催される「ABEMA presents NOAH "THE NEW YEAR" 2024」の模様をABEMAで公開!
+
+第6試合 佐々木憂流迦プロレスデビュー戦
+杉浦貴 vs 佐々木憂流迦
+
+第5試合 愚零闘咲夜降臨
+愚零闘咲夜&amp;野崎渚 vs 梅咲遥&amp;高瀬みゆき
+
+第4試合 NOAH vs NJPW
+潮崎豪 vs 小島聡
+
+第3試合 NOAH vs NJPW
+マサ北宮 vs 石井智宏
+
+第2試合 International Sensation
+ジェイク・リー&amp;ジャック・モリス&amp;アンソニー・グリーン vs イホ・デ・ドクトル・ワグナーJr.&amp;ヴィニー・マッサーロ&amp;タイタス・アレクサンダー
+
+第1試合 GHCジュニアヘビー級タッグ選手権 3WAYマッチ
+ドラゴン・べイン&amp;アルファ・ウルフ vs YO-HEY&amp;タダスケ vs ニンジャ・マック&amp;アレハンドロ
+
+ダークマッチ 第2試合
+モハメド ヨネ&amp;小峠篤司&amp;スペル・クレイジー&amp;TERRY YAKI vs 齋藤彰俊&amp;大原はじめ&amp;Hi69&amp;藤村加偉
+
+ダークマッチ 第1試合
+小澤大嗣 vs 大和田 侑</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261228144000 +0000" stop="20261228200000 +0000">
+		<title>NOAH “THE NEW YEAR” 2023.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2023年1月1日に放送された「ABEMA presents NOAH "THE NEW YEAR" 2023」の模様を公開!
+
+第11試合 スペシャル シングルマッチ
+グレート・ムタ vs SHINSUKE NAKAMURA
+
+第10試合 GHCヘビー級選手権試合
+清宮海斗 vs 拳王
+
+第9試合 GHCジュニアヘビー級タッグ選手権
+YO-HEY&amp;Kzy vs 小川良成&amp;Eita
+
+第8試合 GHCタッグ選手権試合
+杉浦貴&amp;小島聡 vs 丸藤正道&amp;KENTA
+
+第7試合 GHCジュニアヘビー級選手権
+AMAKUSA vs 宮脇純太
+
+第6試合 シングルマッチ
+ティモシー・サッチャー vs ジャック・モリス
+
+第5試合 8人タッグマッチ
+船木誠勝&amp;中嶋勝彦&amp;征矢学&amp;大原はじめ vs 馳 浩&amp;藤田和之&amp;ケンドー・カシン&amp;NOSAWA論外
+
+第4試合 6人タッグマッチ
+イホ・デ・ドクトル・ワグナーJr.&amp;小峠篤司&amp;吉岡世起 vs 望月マサアキ&amp;望月ススム&amp;望月ジュニア
+
+第3試合 6人タッグマッチ
+ニンジャ・マック&amp;ダンテ・レオン&amp;アレハンドロ vs 近藤修司&amp;タダスケ&amp;Hi69
+
+第2試合 6人タッグマッチ
+マサ北宮&amp;稲葉大樹&amp;稲村愛輝 vs モハメド ヨネ&amp;齋藤彰俊&amp;谷口周平
+
+第1試合  シングルマッチ
+矢野安崇 vs 小澤大嗣</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261228200000 +0000" stop="20261228215000 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年5月5日に開催される「プロレスリング・ノア 後楽園ホール大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202605_p108/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261228215000 +0000" stop="20261229014500 +0000">
+		<title>プロレスリング・ノア インテックス大阪大会 2026.7.18</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年7月18日に開催される「プロレスリング・ノア on ABEMA インテックス大阪大会」をABEMAで配信!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202607_p1780135272/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261229014500 +0000" stop="20261229021700 +0000">
+		<title>“THE NEW YEAR” EVE出場選手</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年9月12日に後楽園ホールで開催される「LINEヤフー presents N-1 VICTORY 2026」をABEMAで生中継!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202609_p106/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261229021700 +0000" stop="20261229090100 +0000">
+		<title>NOAH “THE NEW YEAR” 2024.1.2</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2024年1月2日に開催される「ABEMA presents NOAH "THE NEW YEAR" 2024」の模様をABEMAで公開!
+
+第6試合 佐々木憂流迦プロレスデビュー戦
+杉浦貴 vs 佐々木憂流迦
+
+第5試合 愚零闘咲夜降臨
+愚零闘咲夜&amp;野崎渚 vs 梅咲遥&amp;高瀬みゆき
+
+第4試合 NOAH vs NJPW
+潮崎豪 vs 小島聡
+
+第3試合 NOAH vs NJPW
+マサ北宮 vs 石井智宏
+
+第2試合 International Sensation
+ジェイク・リー&amp;ジャック・モリス&amp;アンソニー・グリーン vs イホ・デ・ドクトル・ワグナーJr.&amp;ヴィニー・マッサーロ&amp;タイタス・アレクサンダー
+
+第1試合 GHCジュニアヘビー級タッグ選手権 3WAYマッチ
+ドラゴン・べイン&amp;アルファ・ウルフ vs YO-HEY&amp;タダスケ vs ニンジャ・マック&amp;アレハンドロ
+
+ダークマッチ 第2試合
+モハメド ヨネ&amp;小峠篤司&amp;スペル・クレイジー&amp;TERRY YAKI vs 齋藤彰俊&amp;大原はじめ&amp;Hi69&amp;藤村加偉
+
+ダークマッチ 第1試合
+小澤大嗣 vs 大和田 侑</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261229090100 +0000" stop="20261229142100 +0000">
+		<title>NOAH “THE NEW YEAR” 2023.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2023年1月1日に放送された「ABEMA presents NOAH "THE NEW YEAR" 2023」の模様を公開!
+
+第11試合 スペシャル シングルマッチ
+グレート・ムタ vs SHINSUKE NAKAMURA
+
+第10試合 GHCヘビー級選手権試合
+清宮海斗 vs 拳王
+
+第9試合 GHCジュニアヘビー級タッグ選手権
+YO-HEY&amp;Kzy vs 小川良成&amp;Eita
+
+第8試合 GHCタッグ選手権試合
+杉浦貴&amp;小島聡 vs 丸藤正道&amp;KENTA
+
+第7試合 GHCジュニアヘビー級選手権
+AMAKUSA vs 宮脇純太
+
+第6試合 シングルマッチ
+ティモシー・サッチャー vs ジャック・モリス
+
+第5試合 8人タッグマッチ
+船木誠勝&amp;中嶋勝彦&amp;征矢学&amp;大原はじめ vs 馳 浩&amp;藤田和之&amp;ケンドー・カシン&amp;NOSAWA論外
+
+第4試合 6人タッグマッチ
+イホ・デ・ドクトル・ワグナーJr.&amp;小峠篤司&amp;吉岡世起 vs 望月マサアキ&amp;望月ススム&amp;望月ジュニア
+
+第3試合 6人タッグマッチ
+ニンジャ・マック&amp;ダンテ・レオン&amp;アレハンドロ vs 近藤修司&amp;タダスケ&amp;Hi69
+
+第2試合 6人タッグマッチ
+マサ北宮&amp;稲葉大樹&amp;稲村愛輝 vs モハメド ヨネ&amp;齋藤彰俊&amp;谷口周平
+
+第1試合  シングルマッチ
+矢野安崇 vs 小澤大嗣</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-14_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261229142100 +0000" stop="20261229210200 +0000">
+		<title>NOAH “THE NEW YEAR” 2024.1.2</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2024年1月2日に開催される「ABEMA presents NOAH "THE NEW YEAR" 2024」の模様をABEMAで公開!
+
+第6試合 佐々木憂流迦プロレスデビュー戦
+杉浦貴 vs 佐々木憂流迦
+
+第5試合 愚零闘咲夜降臨
+愚零闘咲夜&amp;野崎渚 vs 梅咲遥&amp;高瀬みゆき
+
+第4試合 NOAH vs NJPW
+潮崎豪 vs 小島聡
+
+第3試合 NOAH vs NJPW
+マサ北宮 vs 石井智宏
+
+第2試合 International Sensation
+ジェイク・リー&amp;ジャック・モリス&amp;アンソニー・グリーン vs イホ・デ・ドクトル・ワグナーJr.&amp;ヴィニー・マッサーロ&amp;タイタス・アレクサンダー
+
+第1試合 GHCジュニアヘビー級タッグ選手権 3WAYマッチ
+ドラゴン・べイン&amp;アルファ・ウルフ vs YO-HEY&amp;タダスケ vs ニンジャ・マック&amp;アレハンドロ
+
+ダークマッチ 第2試合
+モハメド ヨネ&amp;小峠篤司&amp;スペル・クレイジー&amp;TERRY YAKI vs 齋藤彰俊&amp;大原はじめ&amp;Hi69&amp;藤村加偉
+
+ダークマッチ 第1試合
+小澤大嗣 vs 大和田 侑</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261229210200 +0000" stop="20261230020700 +0000">
+		<title>プロレスリング・ノア 両国国技館大会 2026.10.25</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年10月25日に両国国技館で開催される「Getworks Presents WRESTLE ODYSSEY II」を公開!
+
+メインイベント GHCヘビー級選手権試合
+(王者)内藤哲也 vs OZAWA
+
+セミファイナル GHCジュニアヘビー級選手権試合
+(王者)カイ・フジムラ vs ドラゴン・ベイン
+
+第7試合 GHCタッグ選手権試合 
+(王者組)征矢 学 飯野雄貴 vs シェイン・ヘイスト マイキー・ニコルス vs カール・アンダーソン ドク・ギャローズ
+
+第6試合 GHCナショナル選手権試合 
+(王者)丸藤正道 vs ルイス・マンテ
+
+第5試合 スペシャルタッグマッチ 〜反逆ノ牙〜
+清宮海斗 Yoshiki Inamura vs 拳王 煌牙
+
+第4試合 GHC200選手権試合
+(王者)HAYATA vs 近藤修司
+
+第3試合 THE FINAL MAYBACH
+KENTA マイバッハ谷口 vs マサ北宮 杉浦 貴
+
+第2試合 4WAYタッグマッチ
+遠藤哲哉 小柳勇斗 vs BUSHI RYUSEI vs アルファ・ウルフ タダスケ vs 藤田和之 ブラックめんそーれ
+
+第1試合 GHCジュニアヘビー級タッグ選手権試合
+(王者組)YO-HEY 政岡 純 vs アレハンドロ 小田嶋大樹
+
+ダークマッチ
+小峠篤司 Hi69 vs 鶴屋浩斗 並木宏也</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202610_p1792921808/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261230020700 +0000" stop="20261230070700 +0000">
+		<title>NOAH “THE NEW YEAR” 2025.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2025年1月1日に開催された「ABEMA presents NOAH “THE NEW YEAR” 2025」の模様をお届け!
+
+ダブルメインイベント2 選手権試合
+清宮海斗 vs OZAWA
+
+ダブルメインイベント1 スペシャルシングルマッチ
+中邑真輔 vs 佐々木憂流迦
+
+GHCタッグ選手権試合
+丸藤正道&amp;杉浦貴 vs ジャック・モリス&amp;オモス
+
+GHCナショナル選手権試合
+征矢学 vs マサ北宮
+
+GHCジュニア選手権試合
+ダガ vs Eita
+
+シングルマッチ
+拳王 vs KENTA
+
+シングルマッチ
+イホ・デ・ドクトル・ワグナーJr. vs ガレノ
+
+シングルマッチ
+藤田和之 vs 小田嶋大樹
+
+8人タッグマッチ
+潮崎豪&amp;モハメド ヨネ&amp;小峠篤司&amp;大原はじめ vs 藤田和之&amp;石川修司&amp;遠藤哲哉&amp;ブラックめんそーれ
+
+GHCジュニアタッグ選手権試合 3WAYマッチ
+HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ・フジムラ
+
+ダークマッチ NOAH THE RUMBLE
+大和田侑 vs 晴斗希 vs 谷口周平 vs タダスケ vs 菊池悠斗 vs LJ・クリアリー vs サクソン・ハックスリー vs ゾザヤ vs 望月成晃 vs タイタス・アレクサンダー vs 井上雅央 vs ダンプ松本</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261230070700 +0000" stop="20261230090800 +0000">
+		<title>DESTINATION 第9~11試合 2024.7.13</title>
+		<desc>プロレスリング・ノア真夏のビッグマッチ、日本武道館で行われる『DESTINATION 2024』。
+清宮海斗、拳王、ジェイク・リー、杉浦貴など日本のプロレス界をリードする選手が集結!
+そしてなんとWWE現役スーパースター、AJスタイルズの出場が決定!
+丸藤正道vsAJスタイルズという世界大注目の夢のカードを見逃すな!
+
+ダブルメインイベント2
+GHCヘビー級選手権試合
+清宮海斗 vs YOICHI
+
+ダブルメインイベント1
+スペシャルシングルマッチ
+丸藤正道 vs AJスタイルズ
+
+LUCHA LIBREスペシャルタッグマッチ
+イホ・デ・ドクトル・ワグナーJr.&amp;ガレノ・デル・マル vs ドラゴン・ベイン&amp;アルファ・ウルフ</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-16_s95_p6/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261230090800 +0000" stop="20261230141400 +0000">
+		<title>プロレスリング・ノア 日本武道館大会 2026.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2026年1月1日に開催される「NOAH日本武道館」をABEMAで配信!
+
+メインイベント GHCヘビー級選手権試合
+(王者)Yoshiki Inamura vs OZAWA
+
+セミファイナル GHCジュニアヘビー級選手権試合
+(王者)高橋ヒロム vs AMAKUSA
+
+第7試合 GHCタッグ選手権試合
+(王者組)丸藤正道 拳王 vs 内藤哲也 BUSHI
+
+第6試合 スペシャルタッグマッチInvasion
+清宮海斗 ジャック・モリス vs カール・アンダーソン ドク・ギャローズ
+
+第5試合 GHCナショナル選手権試合
+(王者)ドラゴン・ベイン vs アルファ・ウルフ
+
+第4試合 Break the Silence 8人タッグマッチ
+KENTA 佐々木憂流迦 遠藤哲哉 HAYATA vs 小峠篤司 モハメド ヨネ 大原はじめ Hi69
+
+第3試合 プログレス アトラス選手権試合
+(王者)ウィル・クロス vs サクソン・ハックスリー
+
+第2試合 Black New Year8人タッグマッチ
+マサ北宮 杉浦 貴 タダスケ 政岡 純 vs 藤田和之 鈴木みのる 谷口周平 宮脇純太
+
+第1試合 GHCジュニアヘビー級タッグ選手権試合3WAYマッチ
+(王者組)ダガ 小田嶋大樹 vs アレハンドロ カイ・フジムラ vs Eita 近藤修司</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/wu_pd18z_s202601_p1/thumb001.png" />
+	</programme>
+	<programme channel="noah" start="20261230141400 +0000" stop="20261230191000 +0000">
+		<title>NOAH “THE NEW YEAR” 2025.1.1</title>
+		<desc>2000年8月5日にプロレス界の“方舟”となるべく旗揚げしたプロレス団体「NOAH」。
+2025年1月1日に開催された「ABEMA presents NOAH “THE NEW YEAR” 2025」の模様をお届け!
+
+ダブルメインイベント2 選手権試合
+清宮海斗 vs OZAWA
+
+ダブルメインイベント1 スペシャルシングルマッチ
+中邑真輔 vs 佐々木憂流迦
+
+GHCタッグ選手権試合
+丸藤正道&amp;杉浦貴 vs ジャック・モリス&amp;オモス
+
+GHCナショナル選手権試合
+征矢学 vs マサ北宮
+
+GHCジュニア選手権試合
+ダガ vs Eita
+
+シングルマッチ
+拳王 vs KENTA
+
+シングルマッチ
+イホ・デ・ドクトル・ワグナーJr. vs ガレノ
+
+シングルマッチ
+藤田和之 vs 小田嶋大樹
+
+8人タッグマッチ
+潮崎豪&amp;モハメド ヨネ&amp;小峠篤司&amp;大原はじめ vs 藤田和之&amp;石川修司&amp;遠藤哲哉&amp;ブラックめんそーれ
+
+GHCジュニアタッグ選手権試合 3WAYマッチ
+HAYATA&amp;YO-HEY vs AMAKUSA&amp;宮脇純太 vs アレハンドロ&amp;カイ・フジムラ
+
+ダークマッチ NOAH THE RUMBLE
+大和田侑 vs 晴斗希 vs 谷口周平 vs タダスケ vs 菊池悠斗 vs LJ・クリアリー vs サクソン・ハックスリー vs ゾザヤ vs 望月成晃 vs タイタス・アレクサンダー vs 井上雅央 vs ダンプ松本</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/517-18_s10_p5/thumb001.png" />
 	</programme>
 	<programme channel="hiphop" start="20261215120000 +0000" stop="20261215170500 +0000">
 		<title>【再放送】フリースタイル日本統一：#84~#94</title>
@@ -34936,6 +36686,21 @@ RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL
 		<title>my name is【一挙放送】#72~#86</title>
 		<desc>ラッパー・シンガー・DJ・カメラマン・ダンサー・グラフィティアーティストなど、いつの時代にも不可欠な時代の先駆者たち。『my name is』は、そんな様々なジャンルで輝きを放ち、”今を生きるアーティスト"に密着するリアルドキュメント。誰もが持つ”名前”に人生を掲げ、唯一無二として表現し続ける彼らの生き様とは・・・?</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-97_s20_p82/thumb001.png" />
+	</programme>
+	<programme channel="hiphop" start="20261230020000 +0000" stop="20261230050000 +0000">
+		<title>【一挙放送】RAPSTAR SEASON1</title>
+		<desc>まだ日の目を見ぬ、次世代を担うラッパーが日本のどこかに存在する...。 昨今のフリースタイルブームにメスを入れるべく、その、完全なる“カウンター”として、次世代ラッパーを発掘する新たなオーディションプロジェクトが発足! オーディション参加者は、番組公式サイト上にある「6つのトラック(音源)」から1曲選び、 即興フリースタイルではなく、自らのLIFE(生い立ち)を投影し練り上げられた 『自己紹介リリック』を乗せ、そのパフォーマンス動画を投稿! 一次審査・二次審査、そしてファイナルステージの末、見事「ラップスタア」の座を手にした栄えある1名のラッパーには、未来を切り開く活動資金『300万円』を贈呈!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-572_s0_p1/thumb001.png" />
+	</programme>
+	<programme channel="hiphop" start="20261230050000 +0000" stop="20261230133000 +0000">
+		<title>【一挙放送】RAPSTAR SEASON2</title>
+		<desc>「ラップスタア誕生！」とは まだ日の目を見ぬ、次世代を担うラッパーが日本のどこかに存在する…。 昨今のフリースタイルブームにメスを入れるべく、その、完全なる“カウンター”として、次世代ラッパーを発掘する新たなオーディションプロジェクトが発足! オーディション参加者は、番組公式サイト上にある「トラック(音源)」から1曲選び、 即興フリースタイルではなく、自らのLIFE(生い立ち)を投影し練り上げられた 『自己紹介リリック』を乗せ、そのパフォーマンス動画を投稿! 優勝を手にした栄えある1名のラッパーには、未来を切り開く活動資金『300万円』を贈呈!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-933_s2_p1/thumb001.png" />
+	</programme>
+	<programme channel="hiphop" start="20261230133000 +0000" stop="20261230203000 +0000">
+		<title>【一挙放送】RAPSTAR SEASON3</title>
+		<desc>「ラップスタア誕生！」とは まだ日の目を見ぬ、次世代を担うラッパーが日本のどこかに存在する…。 昨今のフリースタイルブームにメスを入れるべく、その、完全なる“カウンター”として、次世代ラッパーを発掘する新たなオーディションプロジェクトが発足! オーディション参加者は、番組公式サイト上にある「トラック(音源)」から1曲選び、 即興フリースタイルではなく、自らのLIFE(生い立ち)を投影し練り上げられた 『自己紹介リリック』を乗せ、そのパフォーマンス動画を投稿! 優勝を手にした栄えある1名のラッパーには、未来を切り開く活動資金『300万円』を贈呈!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-1163_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="fishing" start="20261215150000 +0000" stop="20261215160000 +0000">
 		<title>S‐FRONTIER 3 曲げて楽しむ！ジギングロッドの新たな提案 前編</title>
@@ -40367,12 +42132,12 @@ https://www.winticket.jp/keirin/iwakidaira/predictions/
 https://www.winticket.jp/keirin/iwakidaira/racecard/2026122813/races?index=2</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/477-2_s1_p22255/thumb001.png" />
 	</programme>
-	<programme channel="keirin-auto" start="20261229080000 +0000" stop="20261229084500 +0000">
+	<programme channel="keirin-auto" start="20261229080000 +0000" stop="20261229090000 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/keirin-auto/logo.png" />
 	</programme>
-	<programme channel="keirin-auto" start="20261229084500 +0000" stop="20261229113000 +0000">
+	<programme channel="keirin-auto" start="20261229090000 +0000" stop="20261229113000 +0000">
 		<title>武雄 F1 第2日（ナイター）</title>
 		<desc>全レース「WINTICKET」で投票可能!
 全競輪場のレースやオートレースのライブ映像をどの端末からでも無料で楽しめます。
