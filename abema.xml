@@ -144,6 +144,10 @@
 		<display-name>ABEMA SPECIAL 2チャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus/logo.png" />
 	</channel>
+	<channel id="special-plus-2">
+		<display-name>ABEMA SPECIAL 3チャンネル</display-name>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
+	</channel>
 	<channel id="abema-news">
 		<display-name>ABEMA NEWSチャンネル</display-name>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-news/logo.png" />
@@ -1152,9 +1156,11 @@ Lynnさんご出演の「ホタルの嫁入り」をご紹介！
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/15-36_s2_p182/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime" start="20261224140000 +0000" stop="20261224154500 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/abema-anime/logo.png" />
+		<title>映画 えんとつ町のプペル【無料ビデオ1週間】</title>
+		<desc>信じて、信じて、世界を変えろ。
+
+厚い煙に覆われた“えんとつ町”。煙の向こうに“星”があるなんて誰も想像すらしなかった。一年前、この町でただ一人、紙芝居に託して“星”を語っていたブルーノが突然消えてしまい、人々は海の怪物に食べられてしまったと噂した。ブルーノの息子・ルビッチは、学校を辞めてえんとつ掃除屋として家計を助ける。しかしその後も父の教えを守り“星”を信じ続けていたルビッチは町のみんなに嘘つきと後ろ指をさされ、ひとりぼっちになってしまう。そしてハロウィンの夜、彼の前に奇跡が起きた。ゴミから生まれたゴミ人間・プペルが現れ、のけもの同士、二人は友達となる。そんなある日、巨大なゴミの怪物が海から浮かび上がる。それは父の紙芝居に出てきた、閉ざされたこの世界には存在しないはずの“船”だった。父の話に確信を得たルビッチは、プペルと「星を見つけに行こう」と決意する。しかしこの町の治安を守る異端審問官が二人の計画を阻止するために立ちはだかる。それでも父を信じて、互いを信じあって飛び出した二人が、大冒険の先に見た、えんとつ町に隠された驚きの秘密とは？</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-82_s0_p1/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime" start="20261224154500 +0000" stop="20261224160000 +0000">
 		<title>いくだもも！そびー #1〜3</title>
@@ -2576,15 +2582,8 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 	</programme>
 	<programme channel="abema-anime-3" start="20261228132800 +0000" stop="20261228133000 +0000">
 		<title>アニメのトリこ #5</title>
-		<desc>ほっと一息つける番組。…まあまあ、軽く１杯寄ってくだけよ？
-ここはアニメ好きが集まるガレージ居酒屋。
-毎回、素敵なお声を持つお客様がご来店！
-人気声優やアニメ好きゲストの素敵なお声を”お代”として頂き、
-アヒルの大将鳥山さん（麒麟・川島明）と、ゆるりとトークをしたり、
-声にまつわる企画で一緒に遊んだり…
-通にはたまらん、コンテンツゆる語りバラエティ。
-知れば知るほど、もっとトリこになる。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p19/thumb001.png" />
+		<desc>今回は声優の日髙のり子を迎え、2026年３大ニュースを発表！約30年ぶりに演じた役でまさかの筋肉痛！！一体何が！？</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p5/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-3" start="20261228133000 +0000" stop="20261229132800 +0000">
 		<title>No programme</title>
@@ -2593,15 +2592,8 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 	</programme>
 	<programme channel="abema-anime-3" start="20261229132800 +0000" stop="20261229133000 +0000">
 		<title>アニメのトリこ #5</title>
-		<desc>ほっと一息つける番組。…まあまあ、軽く１杯寄ってくだけよ？
-ここはアニメ好きが集まるガレージ居酒屋。
-毎回、素敵なお声を持つお客様がご来店！
-人気声優やアニメ好きゲストの素敵なお声を”お代”として頂き、
-アヒルの大将鳥山さん（麒麟・川島明）と、ゆるりとトークをしたり、
-声にまつわる企画で一緒に遊んだり…
-通にはたまらん、コンテンツゆる語りバラエティ。
-知れば知るほど、もっとトリこになる。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p19/thumb001.png" />
+		<desc>今回は声優の日髙のり子を迎え、2026年３大ニュースを発表！約30年ぶりに演じた役でまさかの筋肉痛！！一体何が！？</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p5/thumb001.png" />
 	</programme>
 	<programme channel="abema-anime-3" start="20261229133000 +0000" stop="20261230132800 +0000">
 		<title>No programme</title>
@@ -2610,15 +2602,8 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 	</programme>
 	<programme channel="abema-anime-3" start="20261230132800 +0000" stop="20261230133000 +0000">
 		<title>アニメのトリこ #5</title>
-		<desc>ほっと一息つける番組。…まあまあ、軽く１杯寄ってくだけよ？
-ここはアニメ好きが集まるガレージ居酒屋。
-毎回、素敵なお声を持つお客様がご来店！
-人気声優やアニメ好きゲストの素敵なお声を”お代”として頂き、
-アヒルの大将鳥山さん（麒麟・川島明）と、ゆるりとトークをしたり、
-声にまつわる企画で一緒に遊んだり…
-通にはたまらん、コンテンツゆる語りバラエティ。
-知れば知るほど、もっとトリこになる。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-35_s1_p19/thumb001.png" />
+		<desc>今回は声優の日髙のり子を迎え、2026年３大ニュースを発表！約30年ぶりに演じた役でまさかの筋肉痛！！一体何が！？</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2075_s1_p5/thumb001.png" />
 	</programme>
 	<programme channel="special-plus-7" start="20261215003000 +0000" stop="20261215190000 +0000">
 		<title>DEATH NOTE -デスノート- #1〜37【無料ビデオ1週間】</title>
@@ -3070,9 +3055,9 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/709-6_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-special-2" start="20261227190000 +0000" stop="20261228010000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/anime-special-2/logo.png" />
+		<title>DD北斗の拳 #1〜26【無料ビデオ1週間】</title>
+		<desc>第1話:世紀末の救世主となるはずだったケンシロウも、現代では北斗神拳を持て余し、仕事が見つからず困っていた。コンビニで偶然再会.したケンシロウ、トキ、ラオウの三兄弟は、たった一つのコンビニバイトの正式採用権の座を巡って、熾烈な戦いを始める。／第2話:コンビニの店長・リュウケンからお駄賃をもらった三兄弟がいそいそと向かった先は、スナックユリア！だが久しぶりの再会だというのに、カウンターの中にいるユリアの様子が、なにかおかしい。三人がユリアの機嫌を直そうと、カラオケを始めると…。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/709-6_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-special-2" start="20261228010000 +0000" stop="20261228070000 +0000">
 		<title>DD北斗の拳2 #1〜24【無料ビデオ1週間】</title>
@@ -3084,10 +3069,15 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 		<desc>第1話:世紀末を求めてさすらうケンシロウがたどり着いたのは、なんと『世紀末学園』！？転校生と間違われたケンシロウは、リンに連れられて２年もみ組へ。そこへいきなり、ジードやトランプたちが襲ってきた！！／第2話:黒生徒会長を目指し学園を牛耳ろうとしているシンと戦うことになったケンシロウ。トランプを倒しながら、シンのいる２年黒組を目指す。黒組に着いたケンシロウたちを待ち受けていたのは、巨大なブタだった！？</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/709-6_s2_p1/thumb001.png" />
 	</programme>
-	<programme channel="anime-special-2" start="20261228130000 +0000" stop="20261229130000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/anime-special-2/logo.png" />
+	<programme channel="anime-special-2" start="20261228130000 +0000" stop="20261229010000 +0000">
+		<title>アクセル・ワールド #1〜24【無料ビデオ2週間】</title>
+		<desc>梅郷中学に通う一年生・有田春雪。丸っこい身体に内気な性格の彼は、学内格差の最底辺にいた。昼休みは学内で唯一、心の休まる場所――トイレの個室からフルダイブしてゲームに興じる惨めな毎日。ひた隠しにしていたそんな姿を、幼馴染のチユリに知られてしまったある日、ハルユキは意外な人物に声をかけられる。もっと先へ――≪加速≫したくはないか、少年。その言葉の主は、誰もが憧れる上級生、黒雪姫であった―。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-8cwxyxikzsj_s0_p1/thumb001.png" />
+	</programme>
+	<programme channel="anime-special-2" start="20261229010000 +0000" stop="20261229130000 +0000">
+		<title>アクセル・ワールド #1〜24【無料ビデオ2週間】</title>
+		<desc>梅郷中学に通う一年生・有田春雪。丸っこい身体に内気な性格の彼は、学内格差の最底辺にいた。昼休みは学内で唯一、心の休まる場所――トイレの個室からフルダイブしてゲームに興じる惨めな毎日。ひた隠しにしていたそんな姿を、幼馴染のチユリに知られてしまったある日、ハルユキは意外な人物に声をかけられる。もっと先へ――≪加速≫したくはないか、少年。その言葉の主は、誰もが憧れる上級生、黒雪姫であった―。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/25-8cwxyxikzsj_s0_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-special-2" start="20261229130000 +0000" stop="20261229190000 +0000">
 		<title>戦姫絶唱シンフォギア #1〜13【無料ビデオ1週間】</title>
@@ -3102,17 +3092,34 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 	<programme channel="anime-special-2" start="20261230010000 +0000" stop="20261230070000 +0000">
 		<title>戦姫絶唱シンフォギアG #1〜13【無料ビデオ1週間】</title>
 		<desc>それは、暗い嵐の夜であった。ルナ・アタックの脅威から100日あまり。戦姫たちをめぐる物語は、疾走する輸送列車と、空を覆いつくさんとするノイズにて幕をあける。何者かによって操られたと思しきノイズの群れを息の合ったコンビネーションにて撃退する響とクリス。列車は目的地である山口県・岩国の米軍基地に到着し、完全聖遺物「ソロモンの杖」の護送任務は完了するのであったが…。時同じくして、最大規模の音楽祭典「QUEENS of MUSIC」に出演する風鳴翼は、新進気鋭のアーティスト・マリアと特別ユニットを組み、登壇する。この舞台を、世界最後のステージと称するマリアの真意を知るものは少ない。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-4_s0_p1/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s2_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-special-2" start="20261230070000 +0000" stop="20261230130000 +0000">
 		<title>戦姫絶唱シンフォギアG #1〜13【無料ビデオ1週間】</title>
 		<desc>それは、暗い嵐の夜であった。ルナ・アタックの脅威から100日あまり。戦姫たちをめぐる物語は、疾走する輸送列車と、空を覆いつくさんとするノイズにて幕をあける。何者かによって操られたと思しきノイズの群れを息の合ったコンビネーションにて撃退する響とクリス。列車は目的地である山口県・岩国の米軍基地に到着し、完全聖遺物「ソロモンの杖」の護送任務は完了するのであったが…。時同じくして、最大規模の音楽祭典「QUEENS of MUSIC」に出演する風鳴翼は、新進気鋭のアーティスト・マリアと特別ユニットを組み、登壇する。この舞台を、世界最後のステージと称するマリアの真意を知るものは少ない。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-4_s0_p1/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s2_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-special-2" start="20261230130000 +0000" stop="20261230190000 +0000">
 		<title>戦姫絶唱シンフォギアGX #1〜13【無料ビデオ1週間】</title>
-		<desc>特異災害対策機動部二課は日本政府から国連へと出向し、超常災害対策機動部タスクフォースS.O.N.G.として再編成される事となった。再観測が懸念されていた認定特異災害を含む、通常の対応力ではあたることすら難しい超常脅威への措置であったが、制御できなくなったシャトルの救助以降は、主に大規模な災害や事故を収束させるための機関として機能するにとどまっていた。だがある日、検知される謎の反応波形。赤き粒子が舞う月下にて人形は、黒衣に身を包んだ小さな人影を睥睨する。それは、新たな戦いの幕開けであった。突如立ち上った火柱は、たちまち炎の海と化し、周辺を舐め尽くしていく。火災救助の応援要請を受けた立花 響は、奇跡のカタチ、シンフォギアを身に纏って駆け抜けていくのだが……。向かう先にて、業火に涙するキャロルとの邂逅があることを知る由も無かった。</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-5_s0_p1/thumb001.png" />
+		<desc>特異災害対策機動部二課は日本政府から国連へと出向し、
+超常災害対策機動部タスクフォースS.O.N.G.として再編成される事となった。
+
+再観測が懸念されていた認定特異災害を含む、
+通常の対応力ではあたることすら難しい超常脅威への措置であったが、
+制御できなくなったシャトルの救助以降は、
+主に大規模な災害や事故を収束させるための機関として機能するにとどまっていた。
+
+だがある日、検知される謎の反応波形。
+赤き粒子が舞う月下にて人形は、黒衣に身を包んだ小さな人影を睥睨する。
+
+それは、新たな戦いの幕開けであった。
+
+突如立ち上った火柱は、たちまち炎の海と化し、周辺を舐め尽くしていく。
+火災救助の応援要請を受けた立花 響は、
+奇跡のカタチ、シンフォギアを身に纏って駆け抜けていくのだが……
+
+向かう先にて、業火に涙するキャロルとの邂逅があることを知る由も無かった。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/115-141_s3_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-special-3" start="20261216190000 +0000" stop="20261217010000 +0000">
 		<title>GATE（ゲート） 自衛隊 彼の地にて、斯く戦えり #1～12</title>
@@ -4564,10 +4571,85 @@ TVアニメ『夜桜さんちの大作戦』新章、作戦開始!!!</desc>
 		<desc>それぞれの思いを残した文化祭も終わり、11月。八幡たちは修学旅行を控えていた。そこへ葉山と戸部が奉仕部を訪れる。ふたりの依頼は、なんと恋の相談。しかしその裏には葉山たちのグループのそれぞれの思惑が絡まっており――。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-78_s2_p1/thumb001.png" />
 	</programme>
-	<programme channel="lovecomedy-anime" start="20261224073000 +0000" stop="20261225193000 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/lovecomedy-anime/logo.png" />
+	<programme channel="lovecomedy-anime" start="20261224073000 +0000" stop="20261224140000 +0000">
+		<title>青春ブタ野郎はバニーガール先輩の夢を見ない #1〜13【無料ビデオ1週間】</title>
+		<desc>峰ヶ原高校の2年生・梓川咲太は、ある日、図書館でバニーガールと出会う。その正体は、咲太と同じ高校の3年生で活動休止中の国民的女優、桜島麻衣だった。周囲からひと際目立つ麻衣だが、何故か彼女の姿は周囲の人間には見えていなかった。
+麻衣から金輪際、私に関わるなと言われるも気になった咲太は翌日、駅のホームで見かけた彼女に話しかける。そして咲太は、麻衣の身に起こっている不思議な現象について聞かされる。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-59_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261224140000 +0000" stop="20261224155000 +0000">
+		<title>青春ブタ野郎はゆめみる少女の夢を見ない【無料ビデオ1週間】</title>
+		<desc>空と海が輝く街“藤沢”に暮らす梓川咲太は高校二年生。
+先輩で恋人の桜島麻衣と過ごす心躍る日常は、初恋の相手、牧之原翔子の出現により一変する。
+何故か翔子は「中学生」と「大人」がふたり存在しているのだ。
+やむなく翔子と一緒に住むことになった咲太は「大人翔子」に翻弄され、
+麻衣との関係がぎくしゃくしてしまう。
+そんな中、「中学生翔子」が重い病気を患っていることが判明し、咲太の傷跡が疼き始める――。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-111_s0_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261224155000 +0000" stop="20261224172500 +0000">
+		<title>青春ブタ野郎はおでかけシスターの夢を見ない【無料ビデオ1週間】</title>
+		<desc>高校二年生の三学期を迎えた梓川咲太。
+三年生の先輩であり恋人の桜島麻衣と、峰ヶ原高校で一緒に過ごせる学生生活も残り僅かとなった。
+そんななか、長年おうち大好きだった妹の花楓は、誰にも明かしたことのない胸の内を咲太に打ち明ける。
+「お兄ちゃんが行ってる高校に行きたい」
+それは花楓にとって大きな決意。
+極めて難しい選択と知りながらも、咲太は優しく花楓の背中を押すことを決める。
+『かえで』から『花楓』へ託された想い。
+二人で踏み出す未来への物語。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-211_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261224172500 +0000" stop="20261224190000 +0000">
+		<title>青春ブタ野郎はランドセルガールの夢を見ない【無料ビデオ1週間】</title>
+		<desc>三学期も残り１ヶ月。恋人の桜島麻衣の卒業式を迎えた梓川咲太。
+七里ヶ浜の海岸で麻衣を待っていると、彼の目の前に麻衣にそっくりな小学生が現れる―</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-245_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261224190000 +0000" stop="20261225013000 +0000">
+		<title>青春ブタ野郎はサンタクロースの夢を見ない #1〜13【無料ビデオ1週間】</title>
+		<desc>大学に入学して半年。高校時代からの友人や恋人の桜島麻衣に加え、新たな出会いも得て、穏やかなキャンパスライフを過ごしていた梓川咲太。
+10月のある日、咲太は同じ大学に通う麻衣の妹、豊浜のどかから相談を受ける。所属するアイドルグループ・スイートバレットのリーダーである広川卯月のソロオファーが増えており、グループとしての今後を心配している様子ののどか。その翌日、授業にやってきた卯月の様子に、咲太は違和感を覚えて……。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-246_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261225013000 +0000" stop="20261225080000 +0000">
+		<title>青春ブタ野郎はバニーガール先輩の夢を見ない #1〜13【無料ビデオ1週間】</title>
+		<desc>峰ヶ原高校の2年生・梓川咲太は、ある日、図書館でバニーガールと出会う。その正体は、咲太と同じ高校の3年生で活動休止中の国民的女優、桜島麻衣だった。周囲からひと際目立つ麻衣だが、何故か彼女の姿は周囲の人間には見えていなかった。
+麻衣から金輪際、私に関わるなと言われるも気になった咲太は翌日、駅のホームで見かけた彼女に話しかける。そして咲太は、麻衣の身に起こっている不思議な現象について聞かされる。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-59_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261225080000 +0000" stop="20261225095000 +0000">
+		<title>青春ブタ野郎はゆめみる少女の夢を見ない【無料ビデオ1週間】</title>
+		<desc>空と海が輝く街“藤沢”に暮らす梓川咲太は高校二年生。
+先輩で恋人の桜島麻衣と過ごす心躍る日常は、初恋の相手、牧之原翔子の出現により一変する。
+何故か翔子は「中学生」と「大人」がふたり存在しているのだ。
+やむなく翔子と一緒に住むことになった咲太は「大人翔子」に翻弄され、
+麻衣との関係がぎくしゃくしてしまう。
+そんな中、「中学生翔子」が重い病気を患っていることが判明し、咲太の傷跡が疼き始める――。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-111_s0_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261225095000 +0000" stop="20261225112500 +0000">
+		<title>青春ブタ野郎はおでかけシスターの夢を見ない【無料ビデオ1週間】</title>
+		<desc>高校二年生の三学期を迎えた梓川咲太。
+三年生の先輩であり恋人の桜島麻衣と、峰ヶ原高校で一緒に過ごせる学生生活も残り僅かとなった。
+そんななか、長年おうち大好きだった妹の花楓は、誰にも明かしたことのない胸の内を咲太に打ち明ける。
+「お兄ちゃんが行ってる高校に行きたい」
+それは花楓にとって大きな決意。
+極めて難しい選択と知りながらも、咲太は優しく花楓の背中を押すことを決める。
+『かえで』から『花楓』へ託された想い。
+二人で踏み出す未来への物語。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-211_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261225112500 +0000" stop="20261225130000 +0000">
+		<title>青春ブタ野郎はランドセルガールの夢を見ない【無料ビデオ1週間】</title>
+		<desc>三学期も残り１ヶ月。恋人の桜島麻衣の卒業式を迎えた梓川咲太。
+七里ヶ浜の海岸で麻衣を待っていると、彼の目の前に麻衣にそっくりな小学生が現れる―</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-245_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="lovecomedy-anime" start="20261225130000 +0000" stop="20261225193000 +0000">
+		<title>青春ブタ野郎はサンタクロースの夢を見ない #1〜13【無料ビデオ1週間】</title>
+		<desc>大学に入学して半年。高校時代からの友人や恋人の桜島麻衣に加え、新たな出会いも得て、穏やかなキャンパスライフを過ごしていた梓川咲太。
+10月のある日、咲太は同じ大学に通う麻衣の妹、豊浜のどかから相談を受ける。所属するアイドルグループ・スイートバレットのリーダーである広川卯月のソロオファーが増えており、グループとしての今後を心配している様子ののどか。その翌日、授業にやってきた卯月の様子に、咲太は違和感を覚えて……。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/26-246_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="lovecomedy-anime" start="20261225193000 +0000" stop="20261226013000 +0000">
 		<title>よわよわ先生 オンエアver. #1〜12【無料ビデオ1週間】</title>
@@ -5624,9 +5706,11 @@ party peopleのみなさんも、そうじゃないみなさんも一緒に盛�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/13-220_s1_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-live" start="20261225100000 +0000" stop="20261225114500 +0000">
-		<title>No programme</title>
-		<desc>No programme</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/anime-live/logo.png" />
+		<title>映画 えんとつ町のプペル【無料ビデオ1週間】</title>
+		<desc>信じて、信じて、世界を変えろ。
+
+厚い煙に覆われた“えんとつ町”。煙の向こうに“星”があるなんて誰も想像すらしなかった。一年前、この町でただ一人、紙芝居に託して“星”を語っていたブルーノが突然消えてしまい、人々は海の怪物に食べられてしまったと噂した。ブルーノの息子・ルビッチは、学校を辞めてえんとつ掃除屋として家計を助ける。しかしその後も父の教えを守り“星”を信じ続けていたルビッチは町のみんなに嘘つきと後ろ指をさされ、ひとりぼっちになってしまう。そしてハロウィンの夜、彼の前に奇跡が起きた。ゴミから生まれたゴミ人間・プペルが現れ、のけもの同士、二人は友達となる。そんなある日、巨大なゴミの怪物が海から浮かび上がる。それは父の紙芝居に出てきた、閉ざされたこの世界には存在しないはずの“船”だった。父の話に確信を得たルビッチは、プペルと「星を見つけに行こう」と決意する。しかしこの町の治安を守る異端審問官が二人の計画を阻止するために立ちはだかる。それでも父を信じて、互いを信じあって飛び出した二人が、大冒険の先に見た、えんとつ町に隠された驚きの秘密とは？</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/19-82_s0_p1/thumb001.png" />
 	</programme>
 	<programme channel="anime-live" start="20261225114500 +0000" stop="20261225143000 +0000">
 		<title>鉄鍋のジャン！#1〜6【無料ビデオ1週間】</title>
@@ -13133,7 +13217,7 @@ BTS、SEVENTEEN、aespa、TOMORROW X TOGETHER、ENHYPENなど豪華アーティ�
 ㊙︎ゲストも登場し、波乱の展開に…!?
 
 東ブクロ・アリコンはDJ KOOを介して、あのM-1戦士を招集!?</desc>
-		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p86/thumb001.png" />
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2071_s1_p7/thumb001.png" />
 	</programme>
 	<programme channel="abema-special" start="20261223150000 +0000" stop="20261223153800 +0000">
 		<title>＃６：亡き親との別れを笑って供養&amp;芸能界の隠れ美脚王決定戦</title>
@@ -15517,6 +15601,38 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 案内人の“リリス”に導かれ、アナザーゾーンに誘われた人たちの行く末を見届ける異世界転生ドッキリ番組</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-4_s0_p167/thumb001.png" />
 	</programme>
+	<programme channel="special-plus-2" start="20261223074000 +0000" stop="20261223120000 +0000">
+		<title>警視庁麻薬取締課 MOGURA 全話一挙</title>
+		<desc>問題を起こし部署を転々とする元マル暴の警察官・伊弉諾翔吉（般若）が配属されたのは、麻薬取締課。
+そこで上司の草田（吹越満）と同僚の高橋（成海璃子）から命じられたのは、大麻畑の発見とラッパーたちの一斉摘発のための潜入捜査だった。
+ラッパーに扮し、クラブに潜入する伊弉諾。薬物の裏取引を目の当たりにするも、「9門」のリーダー・火薬（Jin Dogg）とOG-T（G-k.i.d）に囲まれてしまう。「お前何者？」火薬に問い詰められる伊奘諾。無事にラッパー集団「9門」に潜り込めるのか。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s1_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261223120000 +0000" stop="20261223173000 +0000">
+		<title>警視庁麻薬取締課 MOGURA ー黒トクリュウ潜入捜査ー</title>
+		<desc>名をあげろ、匿名だらけの世の中で。
+
+貧困と暴力がはびこる街・灰島。 若きラッパー・レギオン（Pxrge Trxxxper）は、仲間と音楽で這い上がることを夢見ていた。金も居場所もない彼らに手を差し伸べたのは、SNSで悪をさらし、若者たちの支持を集める男・ドク（池内博之）。その救いの手は、彼らを犯罪の世界へと導いていく。
+一方、元警察官のラッパー・伊弉諾翔吉（般若）には、再び潜入の命が下る。標的は、「闇バイト」で若者を使い捨てる匿名・流動型犯罪グループ〈トクリュウ〉。 組織を追う伊弉諾と、その内側へ呑み込まれていくレギオン。二人の道が交わり、犯罪の脅威は仲間たちの居場所にまで迫っていく。
+
+何者かになるための夢さえ、何者かに利用される街で。 仲間を、未来を、受け継いだ誇りを守るため、彼らは己の“ラップ＝言葉”で巨大な闇に挑む。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/90-2004_s2_p1/thumb001.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261223173000 +0000" stop="20261229043000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/special-plus-2/logo.png" />
+	</programme>
+	<programme channel="special-plus-2" start="20261229043000 +0000" stop="20261229130000 +0000">
+		<title>STARZ &amp; RAPSTAR2026 FINAL STAGE</title>
+		<desc>次世代ラッパーを発掘するオーディションプロジェクト「RAPSTAR 2026」。 
+9回目のシーズンとなる今回の応募者数は過去最多「12,953人」。 
+オーディション参加者は、人気ビートメイカーたちが制作したビートから1曲を選び、自己紹介のリリックを乗せたパフォーマンス動画を投稿。 
+豪華審査員による厳正な審査のもと、ステージを勝ち上がり、見事“RAPSTAR“に輝いた優勝者には、未来を切り開く活動資金「1000万円」を贈呈。
+
+RAPSTARが主催するヒップホップフェス『STARZ』『RAPSTAR2026 FINAL STAGE』独占生中継。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/243-213_s10001_p11/thumb001.png" />
+	</programme>
 	<programme channel="abema-news" start="20261215150000 +0000" stop="20261215170000 +0000">
 		<title>報道ステーション 「今」という世界を見つめる</title>
 		<desc>地上波の放送を見逃してしまった場合でも、手元のスマートフォンやタブレットなどで気軽に「報道ステーション」をご覧いただけます。
@@ -16201,7 +16317,7 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-166_s0_p234/thumb001.png" />
 	</programme>
 	<programme channel="abema-news" start="20261223030000 +0000" stop="20261223040000 +0000">
-		<title>わたしとニュース～そのモヤモヤ、話せば世界が晴れるかも。～</title>
+		<title>わたしとニュース なぜ!?ベランダない家が増加中 #モヤハレ</title>
 		<desc>ニュースをもっと、身近に。
 日常で感じる「これって何で？」「ちょっと変だな」-そんなモヤモヤが、実はニュースの入り口かもしれません。社会や政治、そして暮らしの中の違和感をわたしたちの視点で語り尽くす新感覚の共感型ニュース番組。～そのモヤモヤ、話せば世界が晴れるかも。～</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-157_s0_p238/thumb001.png" />
@@ -16489,11 +16605,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-75_s0_p1239/thumb001.png" />
 	</programme>
 	<programme channel="abema-news" start="20261226133000 +0000" stop="20261226140000 +0000">
-		<title>NO MAKE　-あの人を、話したくなる‐</title>
-		<desc>“あの人の素顔は…”
-俳優・タレント・アーティスト・モデルの素顔に密着。
-表舞台に立つ人の、知られざる過去とそれを受け止めた“イマ“に迫ります。
-見れば、きっと…「あの人を、話したくなる」</desc>
+		<title>NO MAKE 吉永健太朗 甲子園優勝から会社員のイマ</title>
+		<desc>2011年夏の甲子園、八戸学院光星との決勝で11対0の完封勝ちを収め、日大三高を10年ぶり2度目の全国制覇へ導いたエース・吉永健太朗さん(33)。魔球と称されたシンカーで全6試合に登板し59奪三振を記録した天才球児は、プロに進まず早稲田大学へ進学。1年生でリーグ戦の投手3冠と全日本大学野球選手権MVPを獲得したものの、2年生以降はスランプとイップスに苦しみ、社会人野球でも26歳で戦力外となり現役を退きました。「早稲田につぶされた」と言われ続けた真相を甲子園優勝から15年を経て恩師・小倉全由さんとの対談で告白。重圧で「朝ごはんも喉を通らなかった」当時の胸中や、ダメになっていく自分が申し訳なくて恩師に近づけなかった本音も。現在は東京・麻布台ヒルズの人材会社に勤務する会社員として入社当初はメール1件送るのに30分かかり、「前の担当に戻してほしい」とクレームに脇汗をかきながらもがいた日々も。かつての優勝投手が、進路に悩む人たちを支える仕事に就くまでの15年に『NO MAKE』が密着します。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-152_s0_p187/thumb001.png" />
 	</programme>
 	<programme channel="abema-news" start="20261226140000 +0000" stop="20261226150000 +0000">
@@ -16590,11 +16703,8 @@ SNSには書けない禁断の本音をテーマに、ゲストたちが赤裸�
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-75_s0_p1241/thumb001.png" />
 	</programme>
 	<programme channel="abema-news" start="20261227113000 +0000" stop="20261227120000 +0000">
-		<title>NO MAKE　-あの人を、話したくなる‐　【見逃し配信】</title>
-		<desc>“あの人の素顔は…”
-俳優・タレント・アーティスト・モデルの素顔に密着。
-表舞台に立つ人の、知られざる過去とそれを受け止めた“イマ“に迫ります。
-見れば、きっと…「あの人を、話したくなる」</desc>
+		<title>NO MAKE 吉永健太朗 甲子園優勝から会社員のイマ</title>
+		<desc>2011年夏の甲子園、八戸学院光星との決勝で11対0の完封勝ちを収め、日大三高を10年ぶり2度目の全国制覇へ導いたエース・吉永健太朗さん(33)。魔球と称されたシンカーで全6試合に登板し59奪三振を記録した天才球児は、プロに進まず早稲田大学へ進学。1年生でリーグ戦の投手3冠と全日本大学野球選手権MVPを獲得したものの、2年生以降はスランプとイップスに苦しみ、社会人野球でも26歳で戦力外となり現役を退きました。「早稲田につぶされた」と言われ続けた真相を甲子園優勝から15年を経て恩師・小倉全由さんとの対談で告白。重圧で「朝ごはんも喉を通らなかった」当時の胸中や、ダメになっていく自分が申し訳なくて恩師に近づけなかった本音も。現在は東京・麻布台ヒルズの人材会社に勤務する会社員として入社当初はメール1件送るのに30分かかり、「前の担当に戻してほしい」とクレームに脇汗をかきながらもがいた日々も。かつての優勝投手が、進路に悩む人たちを支える仕事に就くまでの15年に『NO MAKE』が密着します。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/89-152_s0_p188/thumb001.png" />
 	</programme>
 	<programme channel="abema-news" start="20261227120000 +0000" stop="20261227130000 +0000">
@@ -30613,7 +30723,7 @@ Mリーグ2026-27では、レギュラーシーズン毎日2卓同時対局が�
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/shogi/logo.png" />
 	</programme>
-	<programme channel="shogi" start="20261227080000 +0000" stop="20261227130000 +0000">
+	<programme channel="shogi" start="20261227080000 +0000" stop="20261227131200 +0000">
 		<title>第10回 侍゛</title>
 		<desc>将棋イベント「侍”」 侍を超える「侍”(ざむらい)」のプロ棋士参加。 トーナメントで優勝を争うが、ここでは、なんとその対局の真横や周りにファンたちが座る。 棋士たちの息づかいや真剣勝負の迫力を肌で感じてもらうことがこのイベントの趣旨。 対局以外にも、爆笑トークショーやファンとのフリートーク、棋士全員との指導対局など、盛りだくさん。 このイベントのためだけに用意された棋士たちの超レアグッズも...。 将棋の楽しさだけでなく、棋士たちの素顔が垣間見られる貴重なイベントの様子をご紹介します。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/175-9_s0_p1/thumb001.png" />
@@ -33644,7 +33754,42 @@ Delgermuru拳信王 vs 相内 誠</desc>
 *Wi-fi環境下でのご利用をおすすめします。</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-9_s63_p63/thumb001.png" />
 	</programme>
-	<programme channel="fighting-sports" start="20261227194500 +0000" stop="20261229034500 +0000">
+	<programme channel="fighting-sports" start="20261227194500 +0000" stop="20261228041500 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png" />
+	</programme>
+	<programme channel="fighting-sports" start="20261228041500 +0000" stop="20261228070000 +0000">
+		<title>K-1 WORLD MAX 2026 前日計量</title>
+		<desc>12月29日(火)、横浜BUNTAIで開催される「K-1 WORLD MAX 2026」。
+ABEMAにて前日公開計量を生中継!
+
+==========
+K-1黄金階級、-70kgの世界一が横浜で決まる!
+
+【K-1 WORLD MAX 2026 -70kg世界最強決定トーナメント・決勝ラウンド】
+開幕戦を勝ち抜いた8名が、1DAYトーナメントで激突。
+一日で頂点まで駆け上がり、世界最強の座をつかむのは誰だ!?
+
+【豪華4大タイトルマッチ】
+7年ぶりにK-1へ参戦する皇治が、ライト級王者・永澤サムエル聖光に挑む!
+
+女子フライ級 SAHO vs 木村萌那
+バンタム級 上遠野寧吾 vs 佐藤執斗
+ヘビー級 アリエル・マチャド vs マキシム・バクラノフ
+ライト級 永澤サムエル聖光 vs 皇治
+
+【ブアカーオ、日本ラストマッチ】
+「K-1 WORLD MAX」を2度制したブアカーオが、日本での最後の一戦へ。
+迎え撃つのは、現K-1 WORLD GPスーパー・ライト級王者の朝久泰央!
+
+2026年を締めくくる立ち技格闘技の祭典をお見逃しなく!
+==========
+
+ぜひ「ABEMA」にて無料でお楽しみください!</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/154-152_s10000_p6/thumb001.png" />
+	</programme>
+	<programme channel="fighting-sports" start="20261228070000 +0000" stop="20261229034500 +0000">
 		<title>No programme</title>
 		<desc>No programme</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/fighting-sports/logo.png" />
@@ -34139,6 +34284,21 @@ ABEMAプレミアムに登録で、PPVチケットが割引で購入できます
 		<title>YOH / SHO【2026年出場試合】</title>
 		<desc>第6試合 BEST OF THE SUPER Jr.33 Bブロック公式戦 YOH vs 金丸義信 | 2026/5/30 BEST OF THE SUPER Jr.33 富山・高岡テクノドーム</desc>
 		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/nj_1866597217661958950/thumb001.png" />
+	</programme>
+	<programme channel="njpw" start="20261223190000 +0000" stop="20261225130000 +0000">
+		<title>No programme</title>
+		<desc>No programme</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/channels/njpw/logo.png" />
+	</programme>
+	<programme channel="njpw" start="20261225130000 +0000" stop="20261225140000 +0000">
+		<title>1.4まで待てない！クリスマスどころじゃないよスペシャル</title>
+		<desc>▼1/4(月)東京ドーム大会『WRESTLE KINGDOM 21』
+「ABEMA de 新日本プロレスワールド(月額850円・税込)」でLIVE配信!
+ご登録はこちら▶︎ https://abema.tv/subscription/lp/b62d41d9-b143-43ae-8a87-0f41b4a7f734
+※2027/4/1〜配信範囲が過去5年分に拡大し、月額980円(税込)となります。
+
+1972年、アントニオ猪木が旗揚げした新日本プロレスは、日本で長い歴史を誇るプロレス団体。「ストロング・スタイル」という熱く激しい闘いを旗印に80年代、90年代には一大プロレス・ブームを巻き起こし、常に日本プロレス界のド真ん中で業界を牽引してきた。現在は日本だけでなく世界中から注目を集めているプロレス団体。</desc>
+		<icon src="https://image.p-c2-x.abema-tv.com/image/programs/38-450_s10000_p3/thumb001.png" />
 	</programme>
 	<programme channel="hiphop" start="20261215120000 +0000" stop="20261215170500 +0000">
 		<title>【再放送】フリースタイル日本統一：#84~#94</title>
